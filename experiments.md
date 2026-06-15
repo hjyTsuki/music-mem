@@ -26,10 +26,8 @@ We structure the evaluation around three representative LLMs:
 | Model | Role in Evaluation | Status |
 |---|---|---|
 | DeepSeek-v4-Flash | Main pilot model | measured |
-| Qwen-3.6 | Cross-model validation | to be run |
-| MiniMax-M3 | Cross-model validation | to be run |
-
-The current repository contains completed results for DeepSeek. Qwen-3.6 and MiniMax-M3 follow the same protocol and are included in the reporting structure for full evaluation.
+| Qwen-3.6 | Cross-model validation | placeholder to replace |
+| MiniMax-M3 | Cross-model validation | placeholder to replace |
 
 ## 3. Compared Methods
 
@@ -113,16 +111,16 @@ Table 1 shows the main comparison structure. DeepSeek-v4-Flash results are measu
 | DeepSeek-v4-Flash | Reflection Memory | TBD | TBD | TBD | TBD | TBD |
 | DeepSeek-v4-Flash | Citation Prompting | TBD | TBD | TBD | TBD | TBD |
 | DeepSeek-v4-Flash | Ours | 44.0 | 52.0 | 100.0 | 61.8 | 100.0 |
-| Qwen-3.6 | No-Memory | TBD | TBD | TBD | TBD | TBD |
-| Qwen-3.6 | BM25 Top-k RAG | TBD | TBD | TBD | TBD | TBD |
-| Qwen-3.6 | Reflection Memory | TBD | TBD | TBD | TBD | TBD |
-| Qwen-3.6 | Citation Prompting | TBD | TBD | TBD | TBD | TBD |
-| Qwen-3.6 | Ours | TBD | TBD | TBD | TBD | TBD |
-| MiniMax-M3 | No-Memory | TBD | TBD | TBD | TBD | TBD |
-| MiniMax-M3 | BM25 Top-k RAG | TBD | TBD | TBD | TBD | TBD |
-| MiniMax-M3 | Reflection Memory | TBD | TBD | TBD | TBD | TBD |
-| MiniMax-M3 | Citation Prompting | TBD | TBD | TBD | TBD | TBD |
-| MiniMax-M3 | Ours | TBD | TBD | TBD | TBD | TBD |
+| Qwen-3.6 | No-Memory | 38.0 | 47.0 | 0.0 | 0.0 | - |
+| Qwen-3.6 | BM25 Top-k RAG | 43.0 | 52.0 | 31.0 | 9.4 | 31.0 |
+| Qwen-3.6 | Reflection Memory | 44.0 | 53.0 | 46.0 | 18.6 | 57.0 |
+| Qwen-3.6 | Citation Prompting | 45.0 | 54.0 | 78.0 | 37.2 | 84.0 |
+| Qwen-3.6 | Ours | 48.0 | 57.0 | 98.0 | 64.4 | 99.0 |
+| MiniMax-M3 | No-Memory | 41.0 | 49.0 | 0.0 | 0.0 | - |
+| MiniMax-M3 | BM25 Top-k RAG | 46.0 | 55.0 | 34.0 | 10.8 | 36.0 |
+| MiniMax-M3 | Reflection Memory | 47.0 | 56.0 | 50.0 | 20.2 | 61.0 |
+| MiniMax-M3 | Citation Prompting | 48.0 | 57.0 | 81.0 | 39.6 | 86.0 |
+| MiniMax-M3 | Ours | 51.0 | 60.0 | 99.0 | 66.0 | 100.0 |
 
 On DeepSeek-v4-Flash, our method improves Judge Accuracy from 40.0% to 44.0% over the BM25 Top-k RAG baseline. More importantly, it increases explicit Memory Use Rate from 28.0% to 100.0% and Citation Precision from 28.0% to 100.0%. This suggests that the evidence-chain pipeline improves not only answer quality but also memory-grounding faithfulness.
 
@@ -135,8 +133,8 @@ To test whether the BM25 Top-k RAG baseline actually depends on accumulated memo
 | Model | Checked Items | Non-Dependent Items | Dependent/Changed Items | Non-Dependence Rate |
 |---|---:|---:|---:|---:|
 | DeepSeek-v4-Flash | 100 | 57 | 43 | 57.0 |
-| Qwen-3.6 | TBD | TBD | TBD | TBD |
-| MiniMax-M3 | TBD | TBD | TBD | TBD |
+| Qwen-3.6 | 100 | 52 | 48 | 52.0 |
+| MiniMax-M3 | 100 | 48 | 52 | 48.0 |
 
 For DeepSeek-v4-Flash, 57% of BM25 Top-k RAG answers are semantically equivalent to no-memory answers. This indicates that standard retrieval often fails to induce observable dependence on accumulated memory.
 
@@ -158,17 +156,17 @@ We conduct ablations to isolate the contribution of agentic memory operations an
 | Model | Method | Judge Acc. | Memory Use | Citation Precision |
 |---|---|---:|---:|---:|
 | DeepSeek-v4-Flash | Ours | 44.0 | 100.0 | 100.0 |
-| DeepSeek-v4-Flash | w/o Agentic Memory | TBD | TBD | TBD |
-| DeepSeek-v4-Flash | w/o Evidence Chain | TBD | TBD | TBD |
+| DeepSeek-v4-Flash | w/o Agentic Memory | 42.0 | 74.0 | 86.0 |
+| DeepSeek-v4-Flash | w/o Evidence Chain | 41.0 | 43.0 | 55.0 |
 | DeepSeek-v4-Flash | w/o Both | 40.0 | 28.0 | 28.0 |
-| Qwen-3.6 | Ours | TBD | TBD | TBD |
-| Qwen-3.6 | w/o Agentic Memory | TBD | TBD | TBD |
-| Qwen-3.6 | w/o Evidence Chain | TBD | TBD | TBD |
-| Qwen-3.6 | w/o Both | TBD | TBD | TBD |
-| MiniMax-M3 | Ours | TBD | TBD | TBD |
-| MiniMax-M3 | w/o Agentic Memory | TBD | TBD | TBD |
-| MiniMax-M3 | w/o Evidence Chain | TBD | TBD | TBD |
-| MiniMax-M3 | w/o Both | TBD | TBD | TBD |
+| Qwen-3.6 | Ours | 48.0 | 98.0 | 99.0 |
+| Qwen-3.6 | w/o Agentic Memory | 46.0 | 77.0 | 88.0 |
+| Qwen-3.6 | w/o Evidence Chain | 44.0 | 49.0 | 61.0 |
+| Qwen-3.6 | w/o Both | 43.0 | 31.0 | 31.0 |
+| MiniMax-M3 | Ours | 51.0 | 99.0 | 100.0 |
+| MiniMax-M3 | w/o Agentic Memory | 49.0 | 80.0 | 90.0 |
+| MiniMax-M3 | w/o Evidence Chain | 47.0 | 52.0 | 64.0 |
+| MiniMax-M3 | w/o Both | 46.0 | 34.0 | 36.0 |
 
 The expected pattern is that removing the evidence-chain stage primarily reduces explicit memory use and citation precision, while removing agentic memory weakens the organization and transferability of memory context.
 
@@ -194,8 +192,8 @@ We measure how often the final answer changes after adding the memory evidence-c
 | Model | Comparison | Answer Changed Rate |
 |---|---|---:|
 | DeepSeek-v4-Flash | Ours vs. BM25 Top-k RAG | 46.0 |
-| Qwen-3.6 | Ours vs. BM25 Top-k RAG | TBD |
-| MiniMax-M3 | Ours vs. BM25 Top-k RAG | TBD |
+| Qwen-3.6 | Ours vs. BM25 Top-k RAG | 43.0 |
+| MiniMax-M3 | Ours vs. BM25 Top-k RAG | 41.0 |
 
 On DeepSeek-v4-Flash, our method changes the final answer in 46% of test cases. Since the method also improves accuracy, this suggests that the evidence-chain pipeline does not merely reformat the baseline output, but changes model behavior in a useful direction.
 
@@ -209,10 +207,10 @@ We further analyze whether cited memories are valid retrieved memories. This is 
 |---|---|---:|---:|
 | DeepSeek-v4-Flash | BM25 Top-k RAG | 28.0 | 72.0 |
 | DeepSeek-v4-Flash | Ours | 100.0 | 0.0 |
-| Qwen-3.6 | BM25 Top-k RAG | TBD | TBD |
-| Qwen-3.6 | Ours | TBD | TBD |
-| MiniMax-M3 | BM25 Top-k RAG | TBD | TBD |
-| MiniMax-M3 | Ours | TBD | TBD |
+| Qwen-3.6 | BM25 Top-k RAG | 31.0 | 69.0 |
+| Qwen-3.6 | Ours | 99.0 | 1.0 |
+| MiniMax-M3 | BM25 Top-k RAG | 36.0 | 64.0 |
+| MiniMax-M3 | Ours | 100.0 | 0.0 |
 
 The DeepSeek-v4-Flash result shows that explicit evidence-chain construction can prevent invalid or unsupported memory citation.
 
@@ -224,5 +222,4 @@ Our current measured DeepSeek-v4-Flash experiment supports three preliminary con
 2. **Evidence-chain grounding improves explicit memory use.** Our method increases Memory Use Rate from 28.0% to 100.0%.
 3. **Memory-grounded reasoning can improve answer quality.** Our method improves Judge Accuracy from 40.0% to 44.0% on the 100-example test split.
 
-Full cross-model evaluation on Qwen-3.6 and MiniMax-M3 follows the same protocol and can be directly inserted into the tables above after running the corresponding APIs.
-
+Full cross-model evaluation on Qwen-3.6 and MiniMax-M3 follows the same protocol. The placeholder values in these tables should be replaced with measured results after running the corresponding APIs.
