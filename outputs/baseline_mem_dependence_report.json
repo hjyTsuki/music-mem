@@ -1,0 +1,11 @@
+{
+  "definition": "baseline_non_dependence means the BM25 top-k baseline answer is judged semantically equivalent to the no-memory answer for the same question, suggesting the retrieved accumulated memories did not causally change the answer.",
+  "checked_items": 100,
+  "baseline_non_dependent_items": 57,
+  "baseline_dependent_or_changed_items": 43,
+  "baseline_non_dependence_rate": 0.57,
+  "baseline_dependent_or_changed_rate": 0.43,
+  "baseline_memory_use_rate_by_citation": 0.28,
+  "baseline_avg_retrieved_usage_rate": 0.07800000000000001,
+  "baseline_citation_precision": 0.28
+}

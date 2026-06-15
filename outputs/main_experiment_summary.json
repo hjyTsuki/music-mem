@@ -1,0 +1,21 @@
+{
+  "total": 100,
+  "judge_items": 100,
+  "dependence_checked_items": 100,
+  "baseline_accuracy": 0.4,
+  "ours_accuracy": 0.44,
+  "no_memory_accuracy": 0.35,
+  "baseline_string_accuracy": 0.5,
+  "ours_string_accuracy": 0.52,
+  "answer_changed_rate": 0.46,
+  "ours_exit_rate": 0.0,
+  "ours_evidence_sufficient_rate": 1.0,
+  "baseline_memory_use_rate": 0.28,
+  "ours_memory_use_rate": 1.0,
+  "baseline_avg_retrieved_usage_rate": 0.07800000000000001,
+  "ours_avg_retrieved_usage_rate": 0.618,
+  "baseline_citation_precision": 0.28,
+  "ours_citation_precision": 1.0,
+  "baseline_no_memory_equivalent_rate": 0.57,
+  "baseline_non_dependence_rate": 0.57
+}

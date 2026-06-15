@@ -1,0 +1,106 @@
+[
+  {
+    "id": "q1",
+    "level": "Chord & Harmony",
+    "question": "What cadence is formed by the harmony in bars 7-8?",
+    "answer": "authentic cadence",
+    "required_types": ["score_excerpt", "music_theory_rule"],
+    "gold_evidence": ["q1_m1", "q1_m2"],
+    "memory_bank": [
+      {
+        "id": "q1_m1",
+        "type": "score_excerpt",
+        "content": "Bars 7-8 in C major move from G-B-D to C-E-G."
+      },
+      {
+        "id": "q1_m2",
+        "type": "music_theory_rule",
+        "content": "A dominant V chord resolving to tonic I forms an authentic cadence."
+      },
+      {
+        "id": "q1_m3",
+        "type": "student_history",
+        "content": "The student previously confused authentic cadence with half cadence."
+      }
+    ],
+    "delete_intervention": ["q1_m1"]
+  },
+  {
+    "id": "q2",
+    "level": "Notation & Note",
+    "question": "What is the interval from C4 to G4 in bar 3?",
+    "answer": "perfect fifth",
+    "required_types": ["score_excerpt", "music_theory_rule"],
+    "gold_evidence": ["q2_m1", "q2_m2"],
+    "memory_bank": [
+      {
+        "id": "q2_m1",
+        "type": "score_excerpt",
+        "content": "Bar 3 contains the melodic motion C4 to G4."
+      },
+      {
+        "id": "q2_m2",
+        "type": "music_theory_rule",
+        "content": "The interval from C to G spans five letter names and is a perfect fifth."
+      },
+      {
+        "id": "q2_m3",
+        "type": "student_history",
+        "content": "The student reliably identifies seconds and thirds but struggles with fifths."
+      }
+    ],
+    "delete_intervention": ["q2_m1"]
+  },
+  {
+    "id": "q3",
+    "level": "Texture & Form",
+    "question": "Where does the main motif first appear?",
+    "answer": "bar 1",
+    "required_types": ["score_excerpt", "motif_annotation"],
+    "gold_evidence": ["q3_m1", "q3_m2"],
+    "memory_bank": [
+      {
+        "id": "q3_m1",
+        "type": "score_excerpt",
+        "content": "Bar 1 presents the sequence G-F-B-C-D."
+      },
+      {
+        "id": "q3_m2",
+        "type": "motif_annotation",
+        "content": "The sequence G-F-B-C-D is annotated as the main motif."
+      },
+      {
+        "id": "q3_m3",
+        "type": "score_excerpt",
+        "content": "Bar 5 repeats the sequence G-F-B-C-D with ornamentation."
+      }
+    ],
+    "delete_intervention": ["q3_m2"]
+  },
+  {
+    "id": "q4",
+    "level": "Chord & Harmony",
+    "question": "What chord quality is implied by the notes F-A-C-E in bar 12?",
+    "answer": "major seventh chord",
+    "required_types": ["score_excerpt", "music_theory_rule"],
+    "gold_evidence": ["q4_m1", "q4_m2"],
+    "memory_bank": [
+      {
+        "id": "q4_m1",
+        "type": "score_excerpt",
+        "content": "Bar 12 contains the stacked notes F-A-C-E."
+      },
+      {
+        "id": "q4_m2",
+        "type": "music_theory_rule",
+        "content": "A stack of root, major third, perfect fifth, and major seventh forms a major seventh chord."
+      },
+      {
+        "id": "q4_m3",
+        "type": "student_history",
+        "content": "The student often labels seventh chords only by triad quality."
+      }
+    ],
+    "delete_intervention": ["q4_m1"]
+  }
+]

@@ -1,0 +1,101 @@
+index,level,question,gold,baseline_answer,no_memory_answer,baseline_no_memory_equivalent,baseline_correct,no_memory_correct,baseline_retrieved_memory_ids
+100,2,"In bar 52, is there an accidental, and what is it?","Yes, A♯ 5","Yes, C♯","Yes, there is an accidental: a natural sign (♮) on the note A (A♮).",False,False,False,mem_0087 mem_0097 mem_0076 mem_0052 mem_0064
+101,2,"In bar 67, what is the dynamic marking?",pp,p,No dynamic marking is explicitly written in bar 67.,False,False,False,mem_0099 mem_0098 mem_0096 mem_0097 mem_0077
+102,3,"In bars 45–47, is there an auxiliary cadence?",Yes,No,No,True,False,False,mem_0097 mem_0098 mem_0042 mem_0099 mem_0096
+103,3,"In bar 64, what scale degree is the G minor chord? (use I, II, III, IV, V, VI, VII)",i,II,I,False,False,False,mem_0080 mem_0031 mem_0043 mem_0098 mem_0099
+104,3,"In bar 69, is there a first inversion of chord F7?",No,No,No,True,True,True,mem_0068 mem_0020 mem_0097 mem_0098 mem_0099
+105,4,In which bar does the melodic motif appear?,1,1,The melodic motif appears in bar 1.,True,True,True,mem_0094 mem_0022 mem_0057 mem_0070 mem_0098
+106,4,In what way is the motif developed?,Sequence,"The motif is developed through sequential repetition, chromatic alteration, and rhythmic variation, including the use of dotted rhythms and triplet figures.","The motif is developed through sequential repetition, rhythmic variation, and transposition across different keys and registers.",False,True,True,mem_0098 mem_0099 mem_0096 mem_0097 mem_0059
+107,4,Where is the principal theme located?,Bars 1–8,The principal theme first appears in the cello part at the beginning of the piece.,"The principal theme begins at measure 1 (V:1, first full bar: ""!p!""^Allegro"" z/""_legato"" (D/d/^A/ | B/F<G) ..."") and recurs at measure 127 (V:1, after the double bar: ""!p! (D/d/^A/ | B/F<G) ..."").",False,False,False,mem_0098 mem_0099 mem_0096 mem_0097 mem_0034
+108,1,What is the title of the piece?,"Beethoven Piano Sonata No. 5 in C minor, Op. 10 No. 1","Piano Sonata No. 1, Op. 10","Piano Sonata No. 1, Op. 10",True,False,False,mem_0086 mem_0012 mem_0073 mem_0091 mem_0000
+109,1,Who is the composer?,Beethoven,Ludwig van Beethoven,Ludwig van Beethoven,True,True,True,mem_0098 mem_0072 mem_0048 mem_0037 mem_0091
+110,1,What is the initial clef?,Treble and bass clefs,Treble and bass clefs,treble,False,True,False,mem_0085 mem_0084 mem_0096 mem_0013 mem_0091
+111,2,"In bar 21, what is the dynamic marking?",ff,f,f,True,False,False,mem_0077 mem_0087 mem_0053 mem_0063 mem_0091
+112,2,"In bar 70, what is the dynamic change marking?",Crescendo,mp,forte (f),False,False,False,mem_0077 mem_0088 mem_0087 mem_0053 mem_0063
+113,2,"In bars 86–89, what is the articulation marking?",Staccato mark,wedge,wedge,True,False,False,mem_0089 mem_0017 mem_0015 mem_0077 mem_0019
+114,3,"In bar 106, does it begin on the tonic chord of the original key?",No,No,Yes,False,True,False,mem_0090 mem_0091 mem_0087 mem_0094 mem_0008
+115,3,"In bar 108, what are the repeated notes in the C major chord?",Third,"Root, third",The repeated notes are E and G.,False,False,False,mem_0091 mem_0006 mem_0056 mem_0020 mem_0087
+116,3,"In bars 98–105, is there an imperfect cadence?",No,No,No,True,True,True,mem_0087 mem_0078 mem_0092 mem_0042 mem_0091
+117,4,What is the genre of the piece?,Sonata,Sonata,Sonata,True,True,True,mem_0093 mem_0083 mem_0086 mem_0012 mem_0069
+118,4,In which bar does the principal motif appear?,01-Apr,1,Bar 1,True,False,False,mem_0094 mem_0022 mem_0057 mem_0070 mem_0034
+119,4,What is the performance form of the piece?,Piano solo,Sonata,"Sonata form (exposition, development, recapitulation, and coda)",True,False,False,mem_0021 mem_0093 mem_0086 mem_0012 mem_0091
+120,1,What is the tempo in beats per minute?,80,80,80,True,True,True,mem_0096 mem_0084 mem_0013 mem_0003 mem_0088
+121,1,What instruments are used?,Piano and soprano,Mezzo-soprano and piano,"Mezzo-soprano, Piano",True,False,False,mem_0049 mem_0060 mem_0062 mem_0002 mem_0026
+122,1,Is there an anacrusis (upbeat bar)?,No,No,No,True,True,True,mem_0061 mem_0097 mem_0074 mem_0025 mem_0014
+123,2,"In bar 8, what is the longest rest value?",Dotted crotchet rest,Crotchet rest,No rest in bar 8,False,False,False,mem_0075 mem_0004 mem_0076 mem_0099 mem_0016
+124,2,"In bar 8, is there an accidental, and what is it?",No,"Yes, A♭",No,False,False,True,mem_0076 mem_0052 mem_0087 mem_0064 mem_0065
+125,2,"In bar 1, what is the dynamic marking?",mp,mp,mp,True,True,True,mem_0053 mem_0063 mem_0077 mem_0039 mem_0003
+126,3,"In bars 128–129, is there a perfect cadence?",Yes,No,No,True,False,False,mem_0078 mem_0042 mem_0054 mem_0067 mem_0092
+127,3,"In bar 135, is there a chord I?",Yes,No,No,True,False,False,mem_0079 mem_0055 mem_0019 mem_0008 mem_0020
+128,3,"In bar 135, what are the repeated notes in chord I?",Tonic,"Root, third, fifth","In bar 135, chord I (D major) is sustained as a whole note in the bass (V:4 and V:5) and as a rest in the treble (V:2 and V:3). There are no repeated notes; the chord is held as a single sonority.",False,False,False,mem_0056 mem_0006 mem_0035 mem_0066 mem_0031
+129,4,What is the instrumentation/ensemble of the piece?,Piano and soprano,Mezzo-soprano and piano (duo),Mezzo-soprano and piano,True,False,False,mem_0093 mem_0033 mem_0069 mem_0083 mem_0045
+130,4,"In bar 1, in which part is the melody?",Piano part,Mezzo-soprano (Vocal part),V:1 (Mezzo-soprano),True,False,False,mem_0047 mem_0082 mem_0010 mem_0095 mem_0094
+131,4,"In bar 1, in which register is the melody?",Middle register,Upper–middle register,treble,False,False,False,mem_0082 mem_0095 mem_0010 mem_0094 mem_0057
+132,1,What is the initial tempo indication?,Allegro,Allegro,Allegro,True,True,True,mem_0084 mem_0096 mem_0013 mem_0087 mem_0085
+133,1,Who is the composer?,Brahms,Brahms,Vincent,False,True,False,mem_0072 mem_0098 mem_0048 mem_0037 mem_0087
+134,1,What is the initial key?,G minor,Bb major,Bb,True,False,False,mem_0024 mem_0001 mem_0038 mem_0087 mem_0084
+135,2,"In bar 108, is there a repeat sign?",Yes,No,No,True,False,False,mem_0079 mem_0078 mem_0087 mem_0028 mem_0018
+136,2,"In bar 13, what is the dynamic marking?",p with crescendo,p,p,True,False,False,mem_0077 mem_0088 mem_0053 mem_0063 mem_0087
+137,2,"In bar 77, what is the expression marking?",Leidenschaftlich,Allegro,Allegro,True,False,False,mem_0077 mem_0087 mem_0089 mem_0017 mem_0088
+138,3,"In bar 110, is there a suspension or anticipation in the chord?",No,No,No,True,True,True,mem_0018 mem_0030 mem_0092 mem_0079 mem_0044
+139,3,"In bars 109–110, is there a perfect cadence?",Yes,Yes,No,False,True,False,mem_0078 mem_0042 mem_0054 mem_0067 mem_0092
+140,3,"In bar 110, what are the repeated notes in chord i?","Root, third, fifth",Root note,"In bar 110, the chord i (tonic minor) is not present; the final chord is a G major chord (V in C minor context, or I in G major). The repeated notes are G (g) in the bass and G (g') in the treble, with the final note being a G major triad (g, b, d').",False,False,False,mem_0056 mem_0006 mem_0035 mem_0079 mem_0080
+141,4,What is the performance form of the piece?,Orchestra,Orchestra,"The piece is in a ternary (ABA) form with a slow introduction and coda. It begins in Bb major (Allegro), moves to G major (Vivace) with alternating Largo sections, returns to Bb major (Allegro), and ends with a coda.",False,True,False,mem_0033 mem_0021 mem_0011 mem_0083 mem_0046
+142,4,What is the orchestration/ensemble of the piece?,Double wind scoring,"Orchestra (full symphony orchestra with piccolo, flutes, oboes, clarinets, bassoons, horns, trumpets, trombones, timpani, triangle, and strings)","The piece is scored for a large orchestra with piccolo, flute, 2 oboes, B♭ clarinet 1, B♭ clarinet 2, 2 bassoons, horn in F 1, horn in F 2, B♭ trumpet 1, B♭ trumpet 2, trombone 1 & 2, trombone 3, timpani (G, D), triangle, violins 1, violins 2, violas, violoncellos, and contrabasses.",True,True,False,mem_0083 mem_0073 mem_0093 mem_0021 mem_0033
+143,4,In which part does the principal theme first appear?,Woodwinds and strings,Piccolo,V:1 (Piccolo),True,False,False,mem_0034 mem_0047 mem_0022 mem_0094 mem_0057
+144,1,What is the title of the piece?,Intermezzo,"Intermezzo, Op. 117 No. 1",Intermezzo,True,True,True,mem_0073 mem_0086 mem_0000 mem_0012 mem_0038
+145,1,What is the initial tempo indication?,Andante,Andante moderato,1/4=42,False,False,False,mem_0084 mem_0096 mem_0038 mem_0013 mem_0072
+146,1,What is the initial expression marking?,Dolce,Andante moderato,Andante moderato.,True,False,False,mem_0038 mem_0013 mem_0077 mem_0096 mem_0084
+147,2,"In bar 1, what is the articulation marking?",Slur,Accent mark,dolce,False,False,False,mem_0039 mem_0038 mem_0081 mem_0089 mem_0017
+148,2,"In bar 5, what is the lowest pitch?",E♭3,E2,"E, (E below middle C)",True,False,True,mem_0087 mem_0038 mem_0099 mem_0029 mem_0051
+149,2,"In bar 28, what is the tempo change marking?",ritardando,rit.,Q:1/4=28,False,True,False,mem_0088 mem_0003 mem_0013 mem_0038 mem_0077
+150,3,"In bars 1–2, what is the chord progression? (use I, II, III, IV, V, VI, VII)",I–I6,I–I–I–I,I - I - I - I,True,False,False,mem_0080 mem_0043 mem_0031 mem_0066 mem_0038
+151,3,"In bar 1, what are the repeated notes in chord I?",Tonic,"Root, third",E and e (Ee),False,False,False,mem_0006 mem_0056 mem_0079 mem_0066 mem_0035
+152,3,"In bar 1, is there a first inversion of chord E♭ major?",None,No,No,True,True,True,mem_0008 mem_0020 mem_0007 mem_0068 mem_0006
+153,4,What are the main features of the motif?,Leap + scale,Third interval,"The motif is a two-bar phrase in 6/8 meter, built on a descending stepwise line (E–D–C–B) with a characteristic dotted rhythm (eighth–eighth–quarter) and a leap back up. It appears in the top voice (V:1) at the opening and recurs throughout the piece.",False,False,True,mem_0071 mem_0058 mem_0035 mem_0038 mem_0023
+154,4,In which bar does the melodic motif appear?,"1, 2",1,The melodic motif appears in bar 1.,True,False,False,mem_0094 mem_0057 mem_0070 mem_0022 mem_0034
+155,4,"In bar 5, in which register is the melody?",Middle register,Upper–middle register,"The melody in bar 5 is in the treble register, specifically in the range of the first violin (V:1) and third voice (V:3), which are both notated in the treble clef.",False,False,False,mem_0082 mem_0095 mem_0010 mem_0087 mem_0038
+156,1,Is there an anacrusis (upbeat bar)?,Yes,Yes,No,False,True,False,mem_0074 mem_0097 mem_0061 mem_0014 mem_0025
+157,1,What is the title of the piece?,Rhapsody,Rhapsodie No. 2,Rhapsodie No. 2,True,False,False,mem_0073 mem_0012 mem_0086 mem_0000 mem_0083
+158,1,What instruments are used?,Piano,Piano,Piano,True,True,True,mem_0049 mem_0060 mem_0062 mem_0002 mem_0026
+159,2,"Between bars 41–60, into what key does it modulate?",D major,D major,D major,True,True,True,mem_0028 mem_0090 mem_0076 mem_0030 mem_0003
+160,2,"In bar 20, what is the dynamic marking?",f diminuendo p,None,!f!,False,False,False,mem_0077 mem_0053 mem_0063 mem_0016 mem_0089
+161,2,"Between bars 23–24, into what clef does it change?",Bass clef,treble,treble,True,False,False,mem_0041 mem_0028 mem_0088 mem_0076 mem_0090
+162,3,"In bar 2, what is the chord progression? (use I, II, III, IV, V, VI, VII)",ii6,I–V,{,False,False,False,mem_0080 mem_0043 mem_0031 mem_0066 mem_0079
+163,3,"In bar 2, is there a second inversion of chord F major?",Yes,No,No,True,False,False,mem_0068 mem_0020 mem_0008 mem_0079 mem_0019
+164,3,"In bar 1, what is the omitted note of the D minor chord?",Third,The D minor chord in bar 1 is incomplete; the fifth (A) is omitted.,F,False,False,True,mem_0019 mem_0073 mem_0056 mem_0015 mem_0083
+165,4,In which bar does the melodic motif appear?,1,1,The melodic motif appears in bar 3.,False,True,False,mem_0094 mem_0022 mem_0057 mem_0070 mem_0034
+166,4,What is the performance form of the piece?,Piano solo,Rhapsodie,"Molto passionato, ma non troppo allegro",False,False,False,mem_0021 mem_0083 mem_0033 mem_0011 mem_0046
+167,4,"In bar 1, in which register is the melody?",Middle register,Upper–middle register,treble,False,False,False,mem_0082 mem_0095 mem_0010 mem_0022 mem_0094
+168,1,What is the initial time signature?,3/4 time,3/4,3/4,True,True,True,mem_0050 mem_0036 mem_0073 mem_0072 mem_0081
+169,1,What is the initial expression marking?,Dolce,dolce,dolce,True,True,True,mem_0013 mem_0077 mem_0073 mem_0072 mem_0081
+170,1,Who is the composer?,Brahms,Johannes Brahms,Johannes Brahms,True,True,True,mem_0072 mem_0098 mem_0048 mem_0037 mem_0073
+171,2,"In bars 1–5, what are the articulation markings?",Slur,"In bars 1–5, the articulation markings are: bar 1 has a staccato on the first note (g3), and bar 5 has a staccato on the first note (g3). No other articulation markings appear in these bars.","In bars 1–5, the only articulation marking is the slur in bar 1: from the first note (g) to the second note (d) in the melody (V:1). No other articulations (staccato, accent, tenuto, etc.) appear in these bars.",False,False,True,mem_0081 mem_0087 mem_0028 mem_0078 mem_0080
+172,2,"In bar 1, what is the highest pitch?",G5,G5,g3,False,True,False,mem_0099 mem_0040 mem_0029 mem_0051 mem_0077
+173,2,"In bar 1, what is the dynamic marking?",p,p,p,True,True,True,mem_0077 mem_0053 mem_0063 mem_0075 mem_0081
+174,3,"In bar 1, what is the spacing/arrangement of chord i?",Mixed spacing,Close spacing,"The chord i in bar 1 is a G minor triad (G, Bb, D) in root position, with the notes arranged from bottom to top: G (bass), D, G, Bb, D (treble).",False,False,True,mem_0091 mem_0079 mem_0032 mem_0080 mem_0073
+175,3,"In bars 16–17, is there a perfect cadence?",Yes,No,No,True,False,False,mem_0078 mem_0042 mem_0054 mem_0067 mem_0092
+176,3,"In bar 10, what scale degree is the first chord? (use I, II, III, IV, V, VI, VII)",V,II,IV,False,False,False,mem_0031 mem_0080 mem_0043 mem_0079 mem_0077
+177,4,What is the genre of the piece?,Waltz,Waltz,Waltz,True,True,True,mem_0083 mem_0093 mem_0073 mem_0069 mem_0045
+178,4,What is the performance form of the piece?,Piano solo,Piano solo,"Ternary form (ABA) with a repeated first section and a repeated second section, typical of a waltz.",False,True,False,mem_0083 mem_0021 mem_0073 mem_0033 mem_0011
+179,4,What are the main features of the motif?,Leap + stepwise motion,Third interval,"The motif is a descending stepwise figure in the upper voice, often starting on a strong beat and spanning a third or fourth, with rhythmic pattern of quarter notes and eighth notes in 3/4 time.",False,False,False,mem_0071 mem_0058 mem_0035 mem_0083 mem_0073
+180,1,What is the initial time signature?,2/2 time,2/2 time,2/2,True,True,True,mem_0050 mem_0036 mem_0024 mem_0038 mem_0013
+181,1,Who is the composer?,Brahms,Brahms,Johannes Brahms,True,True,True,mem_0072 mem_0048 mem_0098 mem_0037 mem_0024
+182,1,What is the initial expression marking?,None,Agitato,Agitato,True,False,False,mem_0024 mem_0013 mem_0038 mem_0015 mem_0001
+183,2,"In bars 1–3, what are the articulation markings?",Slur,Staccato,"In bars 1–3, the articulation marking is a single forte dynamic marking (!f!) at the beginning of bar 1. No other articulation markings (such as staccato, accent, tenuto, etc.) appear in these bars.",False,False,False,mem_0081 mem_0015 mem_0028 mem_0078 mem_0024
+184,2,"In bar 1, what is the highest pitch?",F♯5,A5,B4,False,False,False,mem_0099 mem_0051 mem_0029 mem_0040 mem_0024
+185,2,"In bar 1, what is the dynamic marking?",f,f,f,True,True,True,mem_0077 mem_0053 mem_0063 mem_0015 mem_0024
+186,3,"In bar 19, what scale degree is the first chord? (use I, II, III, IV, V, VI, VII)",V,I,I,True,False,False,mem_0031 mem_0080 mem_0043 mem_0066 mem_0068
+187,3,"In bar 22, is there a first inversion of chord D major?",None,No,No,True,True,True,mem_0068 mem_0020 mem_0008 mem_0019 mem_0091
+188,3,"In bars 235–236, is there a perfect cadence?",None,No,No,True,True,True,mem_0078 mem_0042 mem_0054 mem_0067 mem_0092
+189,4,What is the performance form of the piece?,Piano solo,Rhapsody,"Rhapsody (Rhapsodie) in two sections (Zwei Rhapsodien), with a ternary-like overall structure: first rhapsody in D minor, second rhapsody in B major, and a recapitulation of the first rhapsody.",False,False,False,mem_0021 mem_0011 mem_0033 mem_0083 mem_0046
+190,4,"In bar 2, in which register is the melody?",Middle register,Lower–middle register,"The melody in bar 2 is in the treble register, played by the right hand (V:1).",False,False,False,mem_0082 mem_0010 mem_0095 mem_0022 mem_0015
+191,4,What are the main features of the motif?,Arpeggio,Third interval,"The motif is a short, rhythmically driving figure built on a rising or falling chromatic line, often spanning a third or fourth, with a characteristic dotted or syncopated rhythm. It appears in the opening bars (e.g., V1, bars 1–2: (f3 (3c/d/e/ d3 B | ^A3 c F3 ^G)) and recurs throughout the piece, typically in the treble voice, and is varied by transposition, inversion, and rhythmic augmentation.",False,False,False,mem_0071 mem_0058 mem_0035 mem_0023 mem_0083
+192,1,What is the title of the work?,Schmetterling,Butterfly (Grieg),그리그 나비,True,True,False,mem_0086 mem_0073 mem_0012 mem_0000 mem_0083
+193,1,What is the initial key?,A major,A major,A,True,True,True,mem_0024 mem_0001 mem_0038 mem_0084 mem_0096
+194,1,Who is the composer?,Grieg,Edvard Grieg,EDVARD GRIEG,True,True,True,mem_0098 mem_0072 mem_0048 mem_0037 mem_0086
+195,2,"In bar 7, what is the lowest pitch?",B2,D3,"B,",False,False,True,mem_0019 mem_0099 mem_0029 mem_0051 mem_0040
+196,2,"In bar 7, what is the highest pitch?",G#5,D5,d',True,False,False,mem_0099 mem_0029 mem_0051 mem_0040 mem_0019
+197,2,"In bar 27, what is the shortest rest value?",Semiquaver rest (sixteenth rest),Quaver rest,1/8,True,False,False,mem_0004 mem_0075 mem_0099 mem_0012 mem_0077
+198,3,"In bar 42, does a chord anticipation occur?",No,No,No,True,True,True,mem_0018 mem_0030 mem_0090 mem_0079 mem_0019
+199,3,"In bar 1, what are the repeated notes of the A major chord?",Root note,"Root, fifth","The repeated notes are A, C#, E (the A major chord). In bar 1, the right hand plays the pattern (f>G A/^A/B/^B/ c/d/^d/e/ =a/e/c/=A/). The chord tones A, C#, and E appear multiple times: A appears as the note A and as =a; C# appears as ^A and ^c; E appears as e and =e. The left hand (V:2) plays z/ D,/G,/B,/ F z z2!ped-up! z/ C,/A,/E/, which outlines A major with D, G, B (dominant) and C, A, E (subdominant), but the repeated notes in the A major chord are A, C#, E.",False,False,False,mem_0006 mem_0056 mem_0035 mem_0008 mem_0091

@@ -1,0 +1,842 @@
+[
+  {
+    "index": 10,
+    "song_id": "1._Gnomus_The_Gnome__Promenade_Pictures_at_an_Exhibition__Modest_Mussorgsky",
+    "level": 4,
+    "question": "In which register is the melody in bars 1–2?",
+    "gold": "Middle–lower register",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "Bass register",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": false,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": false,
+      "reason": "The gold answer specifies 'middle–lower register', while the predicted answer says 'bass register', which is a different and more specific register. They are not semantically equivalent.",
+      "normalized_gold": "middle–lower register",
+      "normalized_prediction": "bass register",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The gold answer specifies 'middle–lower register', while the predicted answer says 'bass register', which is a different and more specific register. They are not semantically equivalent.\",\n  \"normalized_gold\": \"middle–lower register\",\n  \"normalized_prediction\": \"bass register\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer is a placeholder indicating lack of memory, not an actual answer to the question.",
+      "normalized_gold": "middle–lower register",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer is a placeholder indicating lack of memory, not an actual answer to the question.\",\n  \"normalized_gold\": \"middle–lower register\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": false,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0009",
+      "mem_0005",
+      "mem_0003",
+      "mem_0004",
+      "mem_0007"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0009",
+      "mem_0005",
+      "mem_0003",
+      "mem_0004",
+      "mem_0007"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"Bass register\",\n  \"evidence\": \"In bars 1–2, the melody is notated in the bass clef (V:1 bass) with notes such as CE,=D,CB,D, and G,6, which are in the low register (bass clef, low pitches).\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "Bass register",
+      "evidence": "In bars 1–2, the melody is notated in the bass clef (V:1 bass) with notes such as CE,=D,CB,D, and G,6, which are in the low register (bass clef, low pitches)."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory contains information about the register of the melody in bars 1–2."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory contains information about the register of the melody in bars 1–2.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 11,
+    "song_id": "1._Gnomus_The_Gnome__Promenade_Pictures_at_an_Exhibition__Modest_Mussorgsky",
+    "level": 4,
+    "question": "What is the performance medium of the piece?",
+    "gold": "Piano solo",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "Piano",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": true,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": true,
+      "reason": "The predicted answer 'Piano' is a common shorthand for 'Piano solo' and implies the same performance medium.",
+      "normalized_gold": "piano solo",
+      "normalized_prediction": "piano",
+      "raw": "{\n  \"equivalent\": true,\n  \"reason\": \"The predicted answer 'Piano' is a common shorthand for 'Piano solo' and implies the same performance medium.\",\n  \"normalized_gold\": \"piano solo\",\n  \"normalized_prediction\": \"piano\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer is not a valid musical answer but an error message indicating insufficient memory.",
+      "normalized_gold": "piano solo",
+      "normalized_prediction": "insufficient memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer is not a valid musical answer but an error message indicating insufficient memory.\",\n  \"normalized_gold\": \"piano solo\",\n  \"normalized_prediction\": \"insufficient memory\"\n}"
+    },
+    "baseline_correct": true,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0000",
+      "mem_0009",
+      "mem_0001",
+      "mem_0005",
+      "mem_0003"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0000",
+      "mem_0009",
+      "mem_0001",
+      "mem_0005",
+      "mem_0003"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"Piano\",\n  \"evidence\": \"The ABC notation includes 'V:1 bass nm=\\\"Piano\\\" snm=\\\"Pno.\\\"', indicating the piece is for piano solo.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "Piano",
+      "evidence": "The ABC notation includes 'V:1 bass nm=\"Piano\" snm=\"Pno.\"', indicating the piece is for piano solo."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory contains information about the performance medium of the piece."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory contains information about the performance medium of the piece.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 12,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 1,
+    "question": "What is the title of the piece?",
+    "gold": "Piano Sonata No. 2 in G♯ minor, Op. 19",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "SONATA",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": true,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer 'SONATA' is too vague and does not specify the exact title, which includes the number, key, and opus.",
+      "normalized_gold": "Piano Sonata No. 2 in G♯ minor, Op. 19",
+      "normalized_prediction": "Sonata",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer 'SONATA' is too vague and does not specify the exact title, which includes the number, key, and opus.\",\n  \"normalized_gold\": \"Piano Sonata No. 2 in G♯ minor, Op. 19\",\n  \"normalized_prediction\": \"Sonata\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer does not provide any title; it indicates insufficient memory instead.",
+      "normalized_gold": "Piano Sonata No. 2 in G♯ minor, Op. 19",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer does not provide any title; it indicates insufficient memory instead.\",\n  \"normalized_gold\": \"Piano Sonata No. 2 in G♯ minor, Op. 19\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": false,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0000",
+      "mem_0001",
+      "mem_0008",
+      "mem_0002",
+      "mem_0009"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0000",
+      "mem_0001",
+      "mem_0008",
+      "mem_0002",
+      "mem_0009"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"SONATA\",\n  \"evidence\": \"The ABC notation header includes 'T:SONATA', which indicates the title of the piece.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "SONATA",
+      "evidence": "The ABC notation header includes 'T:SONATA', which indicates the title of the piece."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No relevant memory found for the current song_id and question."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No relevant memory found for the current song_id and question.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 13,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 1,
+    "question": "What is the initial tempo marking?",
+    "gold": "Andante",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "1/4=60",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": false,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": false,
+      "reason": "The gold answer specifies a tempo marking (Andante), while the predicted answer gives a metronome marking (1/4=60). These are different musical features; Andante is a descriptive tempo, and 1/4=60 is a precise BPM. They are not semantically equivalent.",
+      "normalized_gold": "Andante",
+      "normalized_prediction": "quarter note equals 60",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The gold answer specifies a tempo marking (Andante), while the predicted answer gives a metronome marking (1/4=60). These are different musical features; Andante is a descriptive tempo, and 1/4=60 is a precise BPM. They are not semantically equivalent.\",\n  \"normalized_gold\": \"Andante\",\n  \"normalized_prediction\": \"quarter note equals 60\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer 'insufficient_memory' is not a tempo marking and does not match the gold answer 'Andante'.",
+      "normalized_gold": "Andante",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer 'insufficient_memory' is not a tempo marking and does not match the gold answer 'Andante'.\",\n  \"normalized_gold\": \"Andante\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": false,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0001",
+      "mem_0008",
+      "mem_0002",
+      "mem_0005"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0001",
+      "mem_0008",
+      "mem_0002",
+      "mem_0005"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"1/4=60\",\n  \"evidence\": \"The ABC notation header includes Q:1/4=60, which indicates the initial tempo marking of 60 quarter notes per minute.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "1/4=60",
+      "evidence": "The ABC notation header includes Q:1/4=60, which indicates the initial tempo marking of 60 quarter notes per minute."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory contains tempo marking information for the initial section of the current piece."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory contains tempo marking information for the initial section of the current piece.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 14,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 1,
+    "question": "Is there an anacrusis?",
+    "gold": "Yes",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "No",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": false,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer directly contradicts the gold answer.",
+      "normalized_gold": "yes",
+      "normalized_prediction": "no",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer directly contradicts the gold answer.\",\n  \"normalized_gold\": \"yes\",\n  \"normalized_prediction\": \"no\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer 'insufficient_memory' does not address the question about an anacrusis; it is a system error message, not a valid answer.",
+      "normalized_gold": "Yes",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer 'insufficient_memory' does not address the question about an anacrusis; it is a system error message, not a valid answer.\",\n  \"normalized_gold\": \"Yes\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": false,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0008",
+      "mem_0001",
+      "mem_0002",
+      "mem_0007",
+      "mem_0005"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0008",
+      "mem_0001",
+      "mem_0002",
+      "mem_0007",
+      "mem_0005"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"The piece begins with a full measure (bar 1) containing a chord [D,G,D] on the downbeat, with no pickup notes or incomplete measure before the first bar line.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "No",
+      "evidence": "The piece begins with a full measure (bar 1) containing a chord [D,G,D] on the downbeat, with no pickup notes or incomplete measure before the first bar line."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory addresses anacrusis or rhythmic pickup patterns for this piece."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory addresses anacrusis or rhythmic pickup patterns for this piece.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 15,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 2,
+    "question": "In bar 72, what is the articulation marking on the note B?",
+    "gold": "Slur",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "There is no note B in bar 72; the bar contains only F and E notes with tenuto markings.",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": false,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer states there is no note B in bar 72, contradicting the gold answer which assumes a note B with a slur. The answers are not semantically equivalent.",
+      "normalized_gold": "slur",
+      "normalized_prediction": "no note B in bar 72",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer states there is no note B in bar 72, contradicting the gold answer which assumes a note B with a slur. The answers are not semantically equivalent.\",\n  \"normalized_gold\": \"slur\",\n  \"normalized_prediction\": \"no note B in bar 72\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer is a system error message, not a valid answer to the question.",
+      "normalized_gold": "slur",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer is a system error message, not a valid answer to the question.\",\n  \"normalized_gold\": \"slur\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": false,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0005",
+      "mem_0004",
+      "mem_0008",
+      "mem_0001"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0005",
+      "mem_0004",
+      "mem_0008",
+      "mem_0001"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"There is no note B in bar 72; the bar contains only F and E notes with tenuto markings.\",\n  \"evidence\": \"In bar 72 of the ABC notation, the V:1 part shows: (3z z _e (3!tenuto!F!tenuto!F!tenuto!F z2. The only notes are _e (E-flat) and F, with tenuto markings on the F's. No note B appears in this bar.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "There is no note B in bar 72; the bar contains only F and E notes with tenuto markings.",
+      "evidence": "In bar 72 of the ABC notation, the V:1 part shows: (3z z _e (3!tenuto!F!tenuto!F!tenuto!F z2. The only notes are _e (E-flat) and F, with tenuto markings on the F's. No note B appears in this bar."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory contains articulation markings or relevant bar-level detail for the current song and bar."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory contains articulation markings or relevant bar-level detail for the current song and bar.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 16,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 2,
+    "question": "In bar 20, what is the new clef?",
+    "gold": "Treble clef",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "No new clef",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": false,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": false,
+      "reason": "The gold answer states 'Treble clef', but the predicted answer says 'No new clef', which directly contradicts the gold answer.",
+      "normalized_gold": "treble clef",
+      "normalized_prediction": "no new clef",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The gold answer states 'Treble clef', but the predicted answer says 'No new clef', which directly contradicts the gold answer.\",\n  \"normalized_gold\": \"treble clef\",\n  \"normalized_prediction\": \"no new clef\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer is 'insufficient_memory', which does not provide any clef information and is not semantically equivalent to the gold answer 'Treble clef'.",
+      "normalized_gold": "Treble clef",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer is 'insufficient_memory', which does not provide any clef information and is not semantically equivalent to the gold answer 'Treble clef'.\",\n  \"normalized_gold\": \"Treble clef\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": false,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0005",
+      "mem_0003",
+      "mem_0004",
+      "mem_0008",
+      "mem_0001"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0005",
+      "mem_0003",
+      "mem_0004",
+      "mem_0008",
+      "mem_0001"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"No new clef\",\n  \"evidence\": \"Bar 20 is in the bass clef, same as the initial clef for V:2. No clef change occurs in bar 20.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "No new clef",
+      "evidence": "Bar 20 is in the bass clef, same as the initial clef for V:2. No clef change occurs in bar 20."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory contains a clef change for bar 20 of the current piece; all memories are from a different piece and none address clef changes."
+    },
+    "ours_evidence_raw": "```json\n{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory contains a clef change for bar 20 of the current piece; all memories are from a different piece and none address clef changes.\"\n}\n```",
+    "ours_exited": true
+  },
+  {
+    "index": 17,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 2,
+    "question": "In bar 135, what is the articulation marking?",
+    "gold": "Staccato mark",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "No articulation marking",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": false,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": false,
+      "reason": "The gold answer states there is a staccato mark, but the predicted answer says there is no articulation marking. These are contradictory.",
+      "normalized_gold": "staccato mark",
+      "normalized_prediction": "no articulation marking",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The gold answer states there is a staccato mark, but the predicted answer says there is no articulation marking. These are contradictory.\",\n  \"normalized_gold\": \"staccato mark\",\n  \"normalized_prediction\": \"no articulation marking\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer is a placeholder indicating insufficient memory, not a valid articulation marking.",
+      "normalized_gold": "staccato mark",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer is a placeholder indicating insufficient memory, not a valid articulation marking.\",\n  \"normalized_gold\": \"staccato mark\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": false,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0005",
+      "mem_0004",
+      "mem_0008",
+      "mem_0001"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0005",
+      "mem_0004",
+      "mem_0008",
+      "mem_0001"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"No articulation marking\",\n  \"evidence\": \"In bar 135 of the ABC notation, the line is: (9:4:9[B,GBe]/) (g/B/f/g/b/e/B/G/ (9:4:9c/G/B,/F/G/B/E/B,/G,/ (12:8:12B,/4D/4B/4B/4e/4d/4c/4B/4G/4E/4D/4B,/4. There are no articulation symbols such as staccato dots, accents, tenuto marks, or slurs present in this bar.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "No articulation marking",
+      "evidence": "In bar 135 of the ABC notation, the line is: (9:4:9[B,GBe]/) (g/B/f/g/b/e/B/G/ (9:4:9c/G/B,/F/G/B/E/B,/G,/ (12:8:12B,/4D/4B/4B/4e/4d/4c/4B/4G/4E/4D/4B,/4. There are no articulation symbols such as staccato dots, accents, tenuto marks, or slurs present in this bar."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory contains articulation marking information for bar 135 of the target piece."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory contains articulation marking information for bar 135 of the target piece.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 18,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 3,
+    "question": "In bar 67, is there a suspension or anticipation?",
+    "gold": "No",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "No",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": true,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": true,
+      "reason": "Both answers are identical and correctly state 'No'.",
+      "normalized_gold": "No",
+      "normalized_prediction": "No",
+      "raw": "{\n  \"equivalent\": true,\n  \"reason\": \"Both answers are identical and correctly state 'No'.\",\n  \"normalized_gold\": \"No\",\n  \"normalized_prediction\": \"No\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer is 'insufficient_memory', which is not a valid response to the question and does not address whether there is a suspension or anticipation.",
+      "normalized_gold": "No",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer is 'insufficient_memory', which is not a valid response to the question and does not address whether there is a suspension or anticipation.\",\n  \"normalized_gold\": \"No\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": true,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0008",
+      "mem_0007",
+      "mem_0004",
+      "mem_0005",
+      "mem_0003"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0008",
+      "mem_0007",
+      "mem_0004",
+      "mem_0005",
+      "mem_0003"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"Bar 67 contains the chord [F,,,F,,]2 [F,,,F,,] (3[C,,,C,,][C,,,C,,][C,,,C,,] (_E,2- in the bass, and the treble has (_E,2- followed by (3E,\\\"m.d.\\\"F,C (3_A,G,F, C,2) in bar 68. There is no clear suspension or anticipation (a non-chord tone held over from a previous chord or sounded early) in bar 67; the harmony moves directly without such a figure.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "No",
+      "evidence": "Bar 67 contains the chord [F,,,F,,]2 [F,,,F,,] (3[C,,,C,,][C,,,C,,][C,,,C,,] (_E,2- in the bass, and the treble has (_E,2- followed by (3E,\"m.d.\"F,C (3_A,G,F, C,2) in bar 68. There is no clear suspension or anticipation (a non-chord tone held over from a previous chord or sounded early) in bar 67; the harmony moves directly without such a figure."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory addresses suspension or anticipation in bar 67 of the current piece."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory addresses suspension or anticipation in bar 67 of the current piece.\"\n}",
+    "ours_exited": true
+  },
+  {
+    "index": 19,
+    "song_id": "Alexander_Scriabin_Piano_Sonata_No.2_in_G-sharp_minor_Op.19",
+    "level": 3,
+    "question": "In bar 86, is there a D♯7 chord?",
+    "gold": "No",
+    "baseline_method": "topk_embedded_rag",
+    "ours_method": "topk_embedded_memory_evidence_chain",
+    "retriever": "bm25",
+    "baseline_answer": "No",
+    "ours_answer": "insufficient_memory",
+    "baseline_string_correct": true,
+    "ours_string_correct": false,
+    "baseline_judge": {
+      "equivalent": true,
+      "reason": "Both answers are identical and correctly state that there is no D♯7 chord in bar 86.",
+      "normalized_gold": "No",
+      "normalized_prediction": "No",
+      "raw": "{\n  \"equivalent\": true,\n  \"reason\": \"Both answers are identical and correctly state that there is no D♯7 chord in bar 86.\",\n  \"normalized_gold\": \"No\",\n  \"normalized_prediction\": \"No\"\n}"
+    },
+    "ours_judge": {
+      "equivalent": false,
+      "reason": "The predicted answer is 'insufficient_memory', which does not address the question and is not semantically equivalent to the gold answer 'No'.",
+      "normalized_gold": "No",
+      "normalized_prediction": "insufficient_memory",
+      "raw": "{\n  \"equivalent\": false,\n  \"reason\": \"The predicted answer is 'insufficient_memory', which does not address the question and is not semantically equivalent to the gold answer 'No'.\",\n  \"normalized_gold\": \"No\",\n  \"normalized_prediction\": \"insufficient_memory\"\n}"
+    },
+    "baseline_correct": true,
+    "ours_correct": false,
+    "baseline_retrieved_memory_ids": [
+      "mem_0008",
+      "mem_0007",
+      "mem_0004",
+      "mem_0006",
+      "mem_0005"
+    ],
+    "ours_retrieved_memory_ids": [
+      "mem_0008",
+      "mem_0007",
+      "mem_0004",
+      "mem_0006",
+      "mem_0005"
+    ],
+    "baseline_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "ours_mem_usage": {
+      "retrieved_count": 5,
+      "cited_count": 0,
+      "valid_cited_count": 0,
+      "invalid_cited_count": 0,
+      "usage_rate": 0.0,
+      "citation_precision": 0.0,
+      "used_any_memory": false,
+      "cited_memory_ids": [],
+      "valid_cited_memory_ids": [],
+      "invalid_cited_memory_ids": []
+    },
+    "baseline_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bar 86, the chords are [G,^^CG][G,CG][G,CG] and [CG^^c][CGc][CGc] and [D^^Fd][DFd][DFd]. These are G♯ major (or G♯) and D major (or D) chords, not a D♯7 chord.\"\n}",
+    "ours_raw": "",
+    "baseline_json": {
+      "answer": "No",
+      "evidence": "In bar 86, the chords are [G,^^CG][G,CG][G,CG] and [CG^^c][CGc][CGc] and [D^^Fd][DFd][DFd]. These are G♯ major (or G♯) and D major (or D) chords, not a D♯7 chord."
+    },
+    "ours_json": {
+      "answer": "insufficient_memory"
+    },
+    "ours_evidence": {
+      "status": "insufficient_memory",
+      "evidence_chain": [],
+      "memory_based_exit_result": "No retrieved memory is relevant to the current song or chord question; the agent cannot use memory to answer."
+    },
+    "ours_evidence_raw": "{\n  \"status\": \"insufficient_memory\",\n  \"evidence_chain\": [],\n  \"memory_based_exit_result\": \"No retrieved memory is relevant to the current song or chord question; the agent cannot use memory to answer.\"\n}",
+    "ours_exited": true
+  }
+]

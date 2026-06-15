@@ -1,0 +1,1337 @@
+[
+  {
+    "index": 100,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 2,
+    "question": "In bar 52, is there an accidental, and what is it?",
+    "gold": "Yes, A♯ 5",
+    "baseline_answer": "Yes, there is an accidental: a natural sign (♮) on the note A (A♮).",
+    "memory_answer": "Yes, there is an accidental: A♮ (natural) in the bass voice (V:2).",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0052",
+      "mem_0064",
+      "mem_0076",
+      "mem_0087",
+      "mem_0099"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Yes, there is an accidental: a natural sign (♮) on the note A (A♮).\",\n  \"evidence\": \"In bar 52 of V:2, the notation shows `A,,^A,,` where the caret `^` indicates a sharp, but the surrounding context and the use of `!<(!` and `!<)!` articulation marks suggest a natural sign is applied to the A. Specifically, the bar reads: `!<(!\"^[\" A,,^A,,!<)!!mp!!>(!B,,F,,!>)!\"^]\"`. The `^` before `A,,` is a sharp, but the `!<(!` and `!<)!` are articulation marks, not accidentals. However, the presence of `!<(!` and `!<)!` around `A,,^A,,` indicates a dynamic or articulation marking, not an accidental. Upon closer inspection, the bar contains `A,,^A,,` where the `^` is a sharp, but the natural sign is implied by the key signature? No, the key signature is G major (one sharp, F#). The note A in G major is natural. The `^` before `A,,` would make it A♯, but the bar also has `!<(!` and `!<)!` which are not accidentals. The correct interpretation: bar 52 in V:2 has `A,,^A,,` meaning A♯, but the `!<(!` and `!<)!` are articulation marks. However, the question asks about an accidental, and the bar contains a sharp on A. But the bar also has `!<(!` and `!<)!` which are not accidentals. The bar 52 in V:2 is: `!<(!\"^[\" A,,^A,,!<)!!mp!!>(!B,,F,,!>)!\"^]\"`. The `^` before `A,,` is a sharp accidental. So the accidental is a sharp on A.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Yes, there is an accidental: A♮ (natural) in the bass voice (V:2).\",\n  \"evidence\": \"In bar 52 of the ABC notation, V:2 (bass) has the sequence: `(^C,2 A,,2- |!<(!\"^[\" A,,^A,,!<)!!mp!!>(!B,,F,,!>)!\"^]\" |!p! G,,^G,,) (=A,,2- |`. The accidental appears as `^A,,` (A-sharp) and later `=A,,2-` (A-natural). The `=` sign before `A,,` indicates a natural accidental, canceling the previous sharp.\"\n}",
+    "baseline_json": {
+      "raw": "{\n  \"answer\": \"Yes, there is an accidental: a natural sign (♮) on the note A (A♮).\",\n  \"evidence\": \"In bar 52 of V:2, the notation shows `A,,^A,,` where the caret `^` indicates a sharp, but the surrounding context and the use of `!<(!` and `!<)!` articulation marks suggest a natural sign is applied to the A. Specifically, the bar reads: `!<(!\"^[\" A,,^A,,!<)!!mp!!>(!B,,F,,!>)!\"^]\"`. The `^` before `A,,` is a sharp, but the `!<(!` and `!<)!` are articulation marks, not accidentals. However, the presence of `!<(!` and `!<)!` around `A,,^A,,` indicates a dynamic or articulation marking, not an accidental. Upon closer inspection, the bar contains `A,,^A,,` where the `^` is a sharp, but the natural sign is implied by the key signature? No, the key signature is G major (one sharp, F#). The note A in G major is natural. The `^` before `A,,` would make it A♯, but the bar also has `!<(!` and `!<)!` which are not accidentals. The correct interpretation: bar 52 in V:2 has `A,,^A,,` meaning A♯, but the `!<(!` and `!<)!` are articulation marks. However, the question asks about an accidental, and the bar contains a sharp on A. But the bar also has `!<(!` and `!<)!` which are not accidentals. The bar 52 in V:2 is: `!<(!\"^[\" A,,^A,,!<)!!mp!!>(!B,,F,,!>)!\"^]\"`. The `^` before `A,,` is a sharp accidental. So the accidental is a sharp on A.\"\n}"
+    },
+    "memory_json": {
+      "raw": "{\n  \"answer\": \"Yes, there is an accidental: A♮ (natural) in the bass voice (V:2).\",\n  \"evidence\": \"In bar 52 of the ABC notation, V:2 (bass) has the sequence: `(^C,2 A,,2- |!<(!\"^[\" A,,^A,,!<)!!mp!!>(!B,,F,,!>)!\"^]\" |!p! G,,^G,,) (=A,,2- |`. The accidental appears as `^A,,` (A-sharp) and later `=A,,2-` (A-natural). The `=` sign before `A,,` indicates a natural accidental, canceling the previous sharp.\"\n}"
+    }
+  },
+  {
+    "index": 101,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 2,
+    "question": "In bar 67, what is the dynamic marking?",
+    "gold": "pp",
+    "baseline_answer": "No dynamic marking is explicitly written in bar 67; the dynamic context is carried over from the previous bar (bar 66) which has !p!.",
+    "memory_answer": "No dynamic marking",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0099",
+      "mem_0053",
+      "mem_0063",
+      "mem_0077",
+      "mem_0003"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No dynamic marking is explicitly written in bar 67; the dynamic context is carried over from the previous bar (bar 66) which has !p!.\",\n  \"evidence\": \"In bar 67, the ABC notation shows: `z (G,/-[G,_B,]/- [G,B,D]2)`. There is no dynamic marking (!p!, !f!, etc.) attached to any note or rest in this bar. The preceding bar (bar 66) has `!p!` at the start: `z/!p! (D/d/A/ | _B/F<G) (D/d/A/ |`. Therefore, the dynamic in bar 67 is implicitly piano (p) from the previous marking.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No dynamic marking\",\n  \"evidence\": \"In bar 67, the ABC notation shows no dynamic marking. The bar contains: 'z (G,/-[G,_B,]/- [G,B,D]2)'. The only dynamic markings in the surrounding area are '!p!' at the start of bar 66 and '!f!' at bar 74, but bar 67 itself has no explicit dynamic indication.\"\n}",
+    "baseline_json": {
+      "answer": "No dynamic marking is explicitly written in bar 67; the dynamic context is carried over from the previous bar (bar 66) which has !p!.",
+      "evidence": "In bar 67, the ABC notation shows: `z (G,/-[G,_B,]/- [G,B,D]2)`. There is no dynamic marking (!p!, !f!, etc.) attached to any note or rest in this bar. The preceding bar (bar 66) has `!p!` at the start: `z/!p! (D/d/A/ | _B/F<G) (D/d/A/ |`. Therefore, the dynamic in bar 67 is implicitly piano (p) from the previous marking."
+    },
+    "memory_json": {
+      "answer": "No dynamic marking",
+      "evidence": "In bar 67, the ABC notation shows no dynamic marking. The bar contains: 'z (G,/-[G,_B,]/- [G,B,D]2)'. The only dynamic markings in the surrounding area are '!p!' at the start of bar 66 and '!f!' at bar 74, but bar 67 itself has no explicit dynamic indication."
+    }
+  },
+  {
+    "index": 102,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 3,
+    "question": "In bars 45–47, is there an auxiliary cadence?",
+    "gold": "Yes",
+    "baseline_answer": "No, bars 45–47 do not contain an auxiliary cadence. The progression moves from a V (D major) to a deceptive resolution (vi, E minor) in bar 46, then back to V in bar 47, which is a typical dominant–submediant–dominant motion, not an auxiliary cadence (which would involve a tonic chord preceded by its own dominant).",
+    "memory_answer": "No",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0042",
+      "mem_0078",
+      "mem_0097",
+      "mem_0007",
+      "mem_0054"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No, bars 45–47 do not contain an auxiliary cadence. The progression moves from a V (D major) to a deceptive resolution (vi, E minor) in bar 46, then back to V in bar 47, which is a typical dominant–submediant–dominant motion, not an auxiliary cadence (which would involve a tonic chord preceded by its own dominant).\",\n  \"evidence\": \"In bar 45, V:1 has ([df]2 [^ce]2) which is a D major chord (V). Bar 46 has d/4e/4f/4g/4a/4g/4f/4e/4 d/4^c/4B/4A/4G/4F/4E/4D/4, outlining an E minor chord (vi). Bar 47 returns to ([DF]2 !breath![^CE]2), again D major (V). This V–vi–V motion is not an auxiliary cadence, which would require a tonic chord preceded by its own dominant (e.g., V/vi–vi).\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"Bars 45–47 contain a V–I motion (D major to G major) in the key of G major, which is a perfect cadence, not an auxiliary cadence. An auxiliary cadence typically involves a progression that begins on a non-tonic chord and ends on a tonic, but without a preceding tonic. Here, the progression is a straightforward dominant–tonic resolution, which is a standard perfect cadence.\"\n}",
+    "baseline_json": {
+      "answer": "No, bars 45–47 do not contain an auxiliary cadence. The progression moves from a V (D major) to a deceptive resolution (vi, E minor) in bar 46, then back to V in bar 47, which is a typical dominant–submediant–dominant motion, not an auxiliary cadence (which would involve a tonic chord preceded by its own dominant).",
+      "evidence": "In bar 45, V:1 has ([df]2 [^ce]2) which is a D major chord (V). Bar 46 has d/4e/4f/4g/4a/4g/4f/4e/4 d/4^c/4B/4A/4G/4F/4E/4D/4, outlining an E minor chord (vi). Bar 47 returns to ([DF]2 !breath![^CE]2), again D major (V). This V–vi–V motion is not an auxiliary cadence, which would require a tonic chord preceded by its own dominant (e.g., V/vi–vi)."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "Bars 45–47 contain a V–I motion (D major to G major) in the key of G major, which is a perfect cadence, not an auxiliary cadence. An auxiliary cadence typically involves a progression that begins on a non-tonic chord and ends on a tonic, but without a preceding tonic. Here, the progression is a straightforward dominant–tonic resolution, which is a standard perfect cadence."
+    }
+  },
+  {
+    "index": 103,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 3,
+    "question": "In bar 64, what scale degree is the G minor chord? (use I, II, III, IV, V, VI, VII)",
+    "gold": "i",
+    "baseline_answer": "I",
+    "memory_answer": "II",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0031",
+      "mem_0043",
+      "mem_0080",
+      "mem_0066",
+      "mem_0032"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"I\",\n  \"evidence\": \"Bar 64 contains the chord [Dd] (D major chord) in the treble, but the bass has [D,A,D] which outlines a D major chord. However, the key signature is G major (one sharp). The chord in bar 64 is D major (V in G major), not G minor. The question asks about a G minor chord in bar 64, but the score shows D major. There is no G minor chord in bar 64. If the question intends the chord in bar 64, it is the dominant (V) in G major.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"II\",\n  \"evidence\": \"The piece is in G major (K:G). In bar 64, the chord is G minor (G–B♭–D). In G major, the chord built on the second scale degree (A) is A minor, not G minor. However, G minor is the chord built on the second scale degree of F major, but here the key is G major. In G major, G minor is the chord on the tonic (I) but with a lowered third, making it a minor tonic. But the question asks for scale degree of the G minor chord in the key of G major. The tonic chord in G major is G major, not G minor. G minor is the chord on the second scale degree of F major, but in G major, G minor is not a diatonic chord. However, in the context of the piece, bar 64 shows a G minor chord (G–B♭–D) which is the ii chord in F major, but the piece is in G major. In G major, the chord G minor is the tonic minor (i), but the question asks for scale degree using Roman numerals I–VII. In major keys, the tonic minor is often considered i, but the question specifies using I, II, III, IV, V, VI, VII (uppercase). In G major, G minor is not a diatonic chord; it is a borrowed chord from the parallel minor. The most common interpretation is that it is the i chord (tonic minor), but since the question asks for scale degree and uses uppercase Roman numerals, it might be considered as I (tonic) but with a minor quality. However, in standard harmonic analysis, a minor chord on the tonic is still labeled as i (lowercase). The question explicitly says 'use I, II, III, IV, V, VI, VII' (uppercase), which suggests they want the scale degree regardless of quality. In G major, the tonic is G, so G minor is still the tonic (I) but with a minor third. Alternatively, if the chord is G minor, it could be the ii chord in F major, but the piece is in G major. Looking at the ABC, bar 64 is in the first ending after the repeat, and the key signature is G major. The chord in bar 64 is G minor (G–B♭–D). In G major, the diatonic",
+    "baseline_json": {
+      "answer": "I",
+      "evidence": "Bar 64 contains the chord [Dd] (D major chord) in the treble, but the bass has [D,A,D] which outlines a D major chord. However, the key signature is G major (one sharp). The chord in bar 64 is D major (V in G major), not G minor. The question asks about a G minor chord in bar 64, but the score shows D major. There is no G minor chord in bar 64. If the question intends the chord in bar 64, it is the dominant (V) in G major."
+    },
+    "memory_json": {
+      "raw": "{\n  \"answer\": \"II\",\n  \"evidence\": \"The piece is in G major (K:G). In bar 64, the chord is G minor (G–B♭–D). In G major, the chord built on the second scale degree (A) is A minor, not G minor. However, G minor is the chord built on the second scale degree of F major, but here the key is G major. In G major, G minor is the chord on the tonic (I) but with a lowered third, making it a minor tonic. But the question asks for scale degree of the G minor chord in the key of G major. The tonic chord in G major is G major, not G minor. G minor is the chord on the second scale degree of F major, but in G major, G minor is not a diatonic chord. However, in the context of the piece, bar 64 shows a G minor chord (G–B♭–D) which is the ii chord in F major, but the piece is in G major. In G major, the chord G minor is the tonic minor (i), but the question asks for scale degree using Roman numerals I–VII. In major keys, the tonic minor is often considered i, but the question specifies using I, II, III, IV, V, VI, VII (uppercase). In G major, G minor is not a diatonic chord; it is a borrowed chord from the parallel minor. The most common interpretation is that it is the i chord (tonic minor), but since the question asks for scale degree and uses uppercase Roman numerals, it might be considered as I (tonic) but with a minor quality. However, in standard harmonic analysis, a minor chord on the tonic is still labeled as i (lowercase). The question explicitly says 'use I, II, III, IV, V, VI, VII' (uppercase), which suggests they want the scale degree regardless of quality. In G major, the tonic is G, so G minor is still the tonic (I) but with a minor third. Alternatively, if the chord is G minor, it could be the ii chord in F major, but the piece is in G major. Looking at the ABC, bar 64 is in the first ending after the repeat, and the key signature is G major. The chord in bar 64 is G minor (G–B♭–D). In G major, the diatonic"
+    }
+  },
+  {
+    "index": 104,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 3,
+    "question": "In bar 69, is there a first inversion of chord F7?",
+    "gold": "No",
+    "baseline_answer": "No, bar 69 does not contain a first inversion of F7. The chord in bar 69 is G minor (G, Bb, D) in root position, not F7.",
+    "memory_answer": "No",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0068",
+      "mem_0008",
+      "mem_0020",
+      "mem_0019",
+      "mem_0055"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No, bar 69 does not contain a first inversion of F7. The chord in bar 69 is G minor (G, Bb, D) in root position, not F7.\",\n  \"evidence\": \"In bar 69, the ABC notation shows: `_e/=B<c) (G/g/d/ | _e/B<c)!pp! (d'/_e'/b/ | .c') z z/ (d/_e/B/ | .c) z z/ (d'/_e'/b/ | .c') z z/ (=F/_e/B/ | c/^G<A) (=F/_e/B/ |!f! c/^G/A) z2`. The chord in bar 69 is `(G/g/d/)` which is G, Bb, D (G minor) in root position. There is no F7 chord in any inversion in this bar.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bar 69, the chord is G, C, E♭ (G, C, E♭) in the key of G major. This is a C minor chord (i, not F7). The bass note is G, which is the fifth of C minor, so it is in second inversion, not first inversion of F7.\"\n}",
+    "baseline_json": {
+      "answer": "No, bar 69 does not contain a first inversion of F7. The chord in bar 69 is G minor (G, Bb, D) in root position, not F7.",
+      "evidence": "In bar 69, the ABC notation shows: `_e/=B<c) (G/g/d/ | _e/B<c)!pp! (d'/_e'/b/ | .c') z z/ (d/_e/B/ | .c) z z/ (d'/_e'/b/ | .c') z z/ (=F/_e/B/ | c/^G<A) (=F/_e/B/ |!f! c/^G/A) z2`. The chord in bar 69 is `(G/g/d/)` which is G, Bb, D (G minor) in root position. There is no F7 chord in any inversion in this bar."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "In bar 69, the chord is G, C, E♭ (G, C, E♭) in the key of G major. This is a C minor chord (i, not F7). The bass note is G, which is the fifth of C minor, so it is in second inversion, not first inversion of F7."
+    }
+  },
+  {
+    "index": 105,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 4,
+    "question": "In which bar does the melodic motif appear?",
+    "gold": "1",
+    "baseline_answer": "The melodic motif appears in bar 1.",
+    "memory_answer": "1",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0022",
+      "mem_0057",
+      "mem_0070",
+      "mem_0094",
+      "mem_0034"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The melodic motif appears in bar 1.\",\n  \"evidence\": \"The ABC notation shows the motif in V:1 at bar 1: `!p!\\\"^Allegro\\\" z/\\\"_legato\\\" (D/d/^A/ | B/F<G)`. This is the first occurrence of the characteristic pattern.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"1\",\n  \"evidence\": \"The melodic motif (D/d/^A/ | B/F<G) first appears in bar 1 of the score, as shown in the ABC notation at the beginning of the piece.\"\n}",
+    "baseline_json": {
+      "answer": "The melodic motif appears in bar 1.",
+      "evidence": "The ABC notation shows the motif in V:1 at bar 1: `!p!\"^Allegro\" z/\"_legato\" (D/d/^A/ | B/F<G)`. This is the first occurrence of the characteristic pattern."
+    },
+    "memory_json": {
+      "answer": "1",
+      "evidence": "The melodic motif (D/d/^A/ | B/F<G) first appears in bar 1 of the score, as shown in the ABC notation at the beginning of the piece."
+    }
+  },
+  {
+    "index": 106,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 4,
+    "question": "In what way is the motif developed?",
+    "gold": "Sequence",
+    "baseline_answer": "The motif is developed through sequential repetition, rhythmic variation, and harmonic transposition. It appears in both ascending and descending patterns, often with altered intervals and dynamics, and is fragmented across different voices and registers.",
+    "memory_answer": "The motif is developed through sequential repetition, rhythmic variation (including triplets and sextuplets), and ornamentation with non-chord tones.",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0059",
+      "mem_0099",
+      "mem_0096",
+      "mem_0009",
+      "mem_0023"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The motif is developed through sequential repetition, rhythmic variation, and harmonic transposition. It appears in both ascending and descending patterns, often with altered intervals and dynamics, and is fragmented across different voices and registers.\",\n  \"evidence\": \"The ABC notation shows the motif (e.g., D/d/^A/ | B/F<G) repeated sequentially (bars 1-4), transposed (e.g., E/e/B/ | c/^G<A), and varied rhythmically (e.g., dotted rhythms, triplets). Later, it is fragmented (e.g., bars 23-25) and developed with dynamic contrasts (p, cresc., dim.) and articulation (legato, staccato). The motif also appears in inversion and with altered intervals (e.g., bars 28-31).\"\n}",
+    "memory_raw": "{\n  \"answer\": \"The motif is developed through sequential repetition, rhythmic variation (including triplets and sextuplets), and ornamentation with non-chord tones.\",\n  \"evidence\": \"The ABC notation shows the motif (D/d/^A/ | B/F<G) repeated sequentially (e.g., bars 1-4), later varied with triplet figures (3z/ (d/e/(3f/e/d/) in bar 22) and sextuplets (6:4:6(d/^c/d/e/d/c/) in bar 24), and ornamented with non-chord tones (e.g., PTd{^cd} in bar 10).\"\n}",
+    "baseline_json": {
+      "answer": "The motif is developed through sequential repetition, rhythmic variation, and harmonic transposition. It appears in both ascending and descending patterns, often with altered intervals and dynamics, and is fragmented across different voices and registers.",
+      "evidence": "The ABC notation shows the motif (e.g., D/d/^A/ | B/F<G) repeated sequentially (bars 1-4), transposed (e.g., E/e/B/ | c/^G<A), and varied rhythmically (e.g., dotted rhythms, triplets). Later, it is fragmented (e.g., bars 23-25) and developed with dynamic contrasts (p, cresc., dim.) and articulation (legato, staccato). The motif also appears in inversion and with altered intervals (e.g., bars 28-31)."
+    },
+    "memory_json": {
+      "answer": "The motif is developed through sequential repetition, rhythmic variation (including triplets and sextuplets), and ornamentation with non-chord tones.",
+      "evidence": "The ABC notation shows the motif (D/d/^A/ | B/F<G) repeated sequentially (e.g., bars 1-4), later varied with triplet figures (3z/ (d/e/(3f/e/d/) in bar 22) and sextuplets (6:4:6(d/^c/d/e/d/c/) in bar 24), and ornamented with non-chord tones (e.g., PTd{^cd} in bar 10)."
+    }
+  },
+  {
+    "index": 107,
+    "song_id": "Beethoven_-_Sonata_in_G_Op.14_No.2_Movement_I",
+    "level": 4,
+    "question": "Where is the principal theme located?",
+    "gold": "Bars 1–8",
+    "baseline_answer": "The principal theme is located at the beginning of the piece, starting at measure 1 (V1: z/\"_legato\" (D/d/^A/ | B/F<G) ...) and returns in the recapitulation at measure 127 (V1: B/F<G) (E/e/B/ | ...).",
+    "memory_answer": "The principal theme first appears in the cello (V:2) at the beginning of the piece, starting in bar 1.",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0096",
+      "mem_0098",
+      "mem_0099",
+      "mem_0034",
+      "mem_0097"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The principal theme is located at the beginning of the piece, starting at measure 1 (V1: z/\\\"_legato\\\" (D/d/^A/ | B/F<G) ...) and returns in the recapitulation at measure 127 (V1: B/F<G) (E/e/B/ | ...).\",\n  \"evidence\": \"The ABC notation shows the first occurrence of the theme in V1 at the start (X:1, V1: !p!\\\"^Allegro\\\" z/\\\"_legato\\\" (D/d/^A/ | B/F<G) ...) and its return after the development section at measure 127 (V1: B/F<G) (E/e/B/ | ...). The theme is characterized by the ascending arpeggio figure (D/d/^A/ | B/F<G) and its sequential treatment.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"The principal theme first appears in the cello (V:2) at the beginning of the piece, starting in bar 1.\",\n  \"evidence\": \"The ABC notation shows the cello part (V:2) entering with the first notes in bar 1, and the retrieved memory mem_0034 indicates that the principal theme first appears in the cello.\"\n}",
+    "baseline_json": {
+      "answer": "The principal theme is located at the beginning of the piece, starting at measure 1 (V1: z/\"_legato\" (D/d/^A/ | B/F<G) ...) and returns in the recapitulation at measure 127 (V1: B/F<G) (E/e/B/ | ...).",
+      "evidence": "The ABC notation shows the first occurrence of the theme in V1 at the start (X:1, V1: !p!\"^Allegro\" z/\"_legato\" (D/d/^A/ | B/F<G) ...) and its return after the development section at measure 127 (V1: B/F<G) (E/e/B/ | ...). The theme is characterized by the ascending arpeggio figure (D/d/^A/ | B/F<G) and its sequential treatment."
+    },
+    "memory_json": {
+      "answer": "The principal theme first appears in the cello (V:2) at the beginning of the piece, starting in bar 1.",
+      "evidence": "The ABC notation shows the cello part (V:2) entering with the first notes in bar 1, and the retrieved memory mem_0034 indicates that the principal theme first appears in the cello."
+    }
+  },
+  {
+    "index": 108,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 1,
+    "question": "What is the title of the piece?",
+    "gold": "Beethoven Piano Sonata No. 5 in C minor, Op. 10 No. 1",
+    "baseline_answer": "Piano Sonata No. 1, Op. 10",
+    "memory_answer": "Piano Sonata No. 1, Op. 10",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0000",
+      "mem_0012",
+      "mem_0073",
+      "mem_0086",
+      "mem_0001"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Piano Sonata No. 1, Op. 10\",\n  \"evidence\": \"The ABC notation header includes T:Piano Sonata No. 1, Op. 10, which is the title of the piece.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Piano Sonata No. 1, Op. 10\",\n  \"evidence\": \"The ABC notation header includes T:Piano Sonata No. 1, Op. 10, which is the title of the piece.\"\n}",
+    "baseline_json": {
+      "answer": "Piano Sonata No. 1, Op. 10",
+      "evidence": "The ABC notation header includes T:Piano Sonata No. 1, Op. 10, which is the title of the piece."
+    },
+    "memory_json": {
+      "answer": "Piano Sonata No. 1, Op. 10",
+      "evidence": "The ABC notation header includes T:Piano Sonata No. 1, Op. 10, which is the title of the piece."
+    }
+  },
+  {
+    "index": 109,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 1,
+    "question": "Who is the composer?",
+    "gold": "Beethoven",
+    "baseline_answer": "Ludwig van Beethoven",
+    "memory_answer": "Ludwig van Beethoven",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0037",
+      "mem_0048",
+      "mem_0072",
+      "mem_0098",
+      "mem_0000"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Ludwig van Beethoven\",\n  \"evidence\": \"The ABC notation header includes the line 'C:Ludwig van Beethoven', which directly identifies the composer.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Ludwig van Beethoven\",\n  \"evidence\": \"The ABC notation header includes 'C:Ludwig van Beethoven'.\"\n}",
+    "baseline_json": {
+      "answer": "Ludwig van Beethoven",
+      "evidence": "The ABC notation header includes the line 'C:Ludwig van Beethoven', which directly identifies the composer."
+    },
+    "memory_json": {
+      "answer": "Ludwig van Beethoven",
+      "evidence": "The ABC notation header includes 'C:Ludwig van Beethoven'."
+    }
+  },
+  {
+    "index": 110,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 1,
+    "question": "What is the initial clef?",
+    "gold": "Treble and bass clefs",
+    "baseline_answer": "treble",
+    "memory_answer": "Treble and bass clefs",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0085",
+      "mem_0001",
+      "mem_0013",
+      "mem_0024",
+      "mem_0036"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"treble\",\n  \"evidence\": \"The ABC notation for V:1 specifies 'V:1 treble' as the initial clef.\"\n}",
+    "memory_raw": "```json\n{\n  \"answer\": \"Treble and bass clefs\",\n  \"evidence\": \"The ABC notation shows V:1 treble, V:4 treble, V:7 treble for the upper staff group and V:2 bass, V:3 bass, V:5 bass, V:6 bass for the lower staff group, indicating both treble and bass clefs are used initially.\"\n}\n```",
+    "baseline_json": {
+      "answer": "treble",
+      "evidence": "The ABC notation for V:1 specifies 'V:1 treble' as the initial clef."
+    },
+    "memory_json": {
+      "raw": "```json\n{\n  \"answer\": \"Treble and bass clefs\",\n  \"evidence\": \"The ABC notation shows V:1 treble, V:4 treble, V:7 treble for the upper staff group and V:2 bass, V:3 bass, V:5 bass, V:6 bass for the lower staff group, indicating both treble and bass clefs are used initially.\"\n}\n```"
+    }
+  },
+  {
+    "index": 111,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 2,
+    "question": "In bar 21, what is the dynamic marking?",
+    "gold": "ff",
+    "baseline_answer": "f",
+    "memory_answer": "f",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0053",
+      "mem_0063",
+      "mem_0077",
+      "mem_0003",
+      "mem_0015"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"f\",\n  \"evidence\": \"In bar 21 of the ABC notation, the dynamic marking is written as `!f!` before the chord `[Q:1/4=150]\\\"^ten.\\\" C3[Q:1/4=180] z/ C<GE/`.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"f\",\n  \"evidence\": \"In bar 21 of the ABC notation, the dynamic marking is '!f!' (forte) as shown in the sequence: 'z2 (3G,=B,D (3FDB, |!f![Q:1/4=150]\\\"^ten.\\\" C3[Q:1/4=180] z/ C<GE/ |'\"\n}",
+    "baseline_json": {
+      "answer": "f",
+      "evidence": "In bar 21 of the ABC notation, the dynamic marking is written as `!f!` before the chord `[Q:1/4=150]\"^ten.\" C3[Q:1/4=180] z/ C<GE/`."
+    },
+    "memory_json": {
+      "answer": "f",
+      "evidence": "In bar 21 of the ABC notation, the dynamic marking is '!f!' (forte) as shown in the sequence: 'z2 (3G,=B,D (3FDB, |!f![Q:1/4=150]\"^ten.\" C3[Q:1/4=180] z/ C<GE/ |'"
+    }
+  },
+  {
+    "index": 112,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 2,
+    "question": "In bar 70, what is the dynamic change marking?",
+    "gold": "Crescendo",
+    "baseline_answer": "The dynamic marking in bar 70 is '!f!' (forte).",
+    "memory_answer": "!>!",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0053",
+      "mem_0063",
+      "mem_0077",
+      "mem_0088"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The dynamic marking in bar 70 is '!f!' (forte).\",\n  \"evidence\": \"In the ABC notation, bar 70 is written as: '!>!e'4 .G,2'. The dynamic marking '!f!' appears at the beginning of the bar, indicating forte.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"!>!\",\n  \"evidence\": \"In bar 70 of the ABC notation, the marking is !>! (a strong accent).\"\n}",
+    "baseline_json": {
+      "answer": "The dynamic marking in bar 70 is '!f!' (forte).",
+      "evidence": "In the ABC notation, bar 70 is written as: '!>!e'4 .G,2'. The dynamic marking '!f!' appears at the beginning of the bar, indicating forte."
+    },
+    "memory_json": {
+      "answer": "!>!",
+      "evidence": "In bar 70 of the ABC notation, the marking is !>! (a strong accent)."
+    }
+  },
+  {
+    "index": 113,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 2,
+    "question": "In bars 86–89, what is the articulation marking?",
+    "gold": "Staccato mark",
+    "baseline_answer": "The articulation marking in bars 86–89 is the wedge (staccatissimo).",
+    "memory_answer": "Wedge",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0015",
+      "mem_0017",
+      "mem_0039",
+      "mem_0089",
+      "mem_0003"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The articulation marking in bars 86–89 is the wedge (staccatissimo).\",\n  \"evidence\": \"In the ABC notation, bars 86–89 show: !wedge!B,2 z3/2 E<BG/ | !wedge!e2 z3/2 E<=A^F/ | !wedge!e2 z3/2 E<BG/ | !wedge!e2 z3/2 c<^fd/ . The wedge symbol (!wedge!) appears at the beginning of each bar, indicating the articulation marking.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Wedge\",\n  \"evidence\": \"In bars 86–89, the ABC notation shows \\\"!wedge!\\\" before each note: bar 86: \\\"!wedge!B,2 z3/2 E<BG/\\\", bar 87: \\\"!wedge!e2 z3/2 E<=A^F/\\\", bar 88: \\\"!wedge!e2 z3/2 E<BG/\\\", bar 89: \\\"!wedge!e2 z3/2 c<^fd/\\\".\"\n}",
+    "baseline_json": {
+      "answer": "The articulation marking in bars 86–89 is the wedge (staccatissimo).",
+      "evidence": "In the ABC notation, bars 86–89 show: !wedge!B,2 z3/2 E<BG/ | !wedge!e2 z3/2 E<=A^F/ | !wedge!e2 z3/2 E<BG/ | !wedge!e2 z3/2 c<^fd/ . The wedge symbol (!wedge!) appears at the beginning of each bar, indicating the articulation marking."
+    },
+    "memory_json": {
+      "answer": "Wedge",
+      "evidence": "In bars 86–89, the ABC notation shows \"!wedge!\" before each note: bar 86: \"!wedge!B,2 z3/2 E<BG/\", bar 87: \"!wedge!e2 z3/2 E<=A^F/\", bar 88: \"!wedge!e2 z3/2 E<BG/\", bar 89: \"!wedge!e2 z3/2 c<^fd/\"."
+    }
+  },
+  {
+    "index": 114,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 3,
+    "question": "In bar 106, does it begin on the tonic chord of the original key?",
+    "gold": "No",
+    "baseline_answer": "Yes, bar 106 begins on the tonic chord of the original key (E-flat major). The chord is [=EGc], which is the root position tonic triad (E♭–G–C) in E-flat major.",
+    "memory_answer": "No",
+    "baseline_correct": false,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0090",
+      "mem_0006",
+      "mem_0032",
+      "mem_0091",
+      "mem_0007"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Yes, bar 106 begins on the tonic chord of the original key (E-flat major). The chord is [=EGc], which is the root position tonic triad (E♭–G–C) in E-flat major.\",\n  \"evidence\": \"The original key is E♭ major (K:Eb). Bar 106 is the first bar of the second ending (after the repeat sign) and is marked with the chord [=EGc]. In ABC notation, '=' indicates a natural sign, so '=E' is E♮, '=G' is G♮, and '=c' is C♮. However, in the key of E♭, the tonic triad is E♭–G–B♭. The chord [=EGc] contains E♮, G♮, and C♮, which is not the tonic triad of E♭ major. But the chord is actually spelled as [=EGc] where '=E' is a natural sign applied to E, but in the key of E♭, E is already E♭ (with a flat in the key signature). The natural sign cancels the flat, making it E♮. However, the chord [=EGc] is not the tonic chord of E♭ major. The tonic chord in E♭ major is E♭–G–B♭. The chord [=EGc] is E♮–G–C, which is a C major chord (C–E–G) with an added G? Actually, C–E–G is C major, but here it's E♮–G–C, which is a C major chord in first inversion? No, C major chord is C–E–G. Here we have E–G–C, which is the first inversion of C major. But the key is E♭ major, so this is not the tonic. However, looking at the context: bar 106 is the beginning of the recapitulation? The piece is in sonata form, and bar 106 is after the repeat, so it might be the start of the development or recapitulation. But the question asks if it begins on the tonic chord of the original key. The original key is E♭ major. The chord [=EGc] is not the tonic triad. However, the chord is actually spelled with natural signs",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"Bar 106 begins with the chord [=EGc], which is a C major chord (spelled with E, G, C). The original key is E♭ major, whose tonic chord is E♭ major (E♭, G, B♭). Therefore, bar 106 does not begin on the tonic chord of the original key.\"\n}",
+    "baseline_json": {
+      "raw": "{\n  \"answer\": \"Yes, bar 106 begins on the tonic chord of the original key (E-flat major). The chord is [=EGc], which is the root position tonic triad (E♭–G–C) in E-flat major.\",\n  \"evidence\": \"The original key is E♭ major (K:Eb). Bar 106 is the first bar of the second ending (after the repeat sign) and is marked with the chord [=EGc]. In ABC notation, '=' indicates a natural sign, so '=E' is E♮, '=G' is G♮, and '=c' is C♮. However, in the key of E♭, the tonic triad is E♭–G–B♭. The chord [=EGc] contains E♮, G♮, and C♮, which is not the tonic triad of E♭ major. But the chord is actually spelled as [=EGc] where '=E' is a natural sign applied to E, but in the key of E♭, E is already E♭ (with a flat in the key signature). The natural sign cancels the flat, making it E♮. However, the chord [=EGc] is not the tonic chord of E♭ major. The tonic chord in E♭ major is E♭–G–B♭. The chord [=EGc] is E♮–G–C, which is a C major chord (C–E–G) with an added G? Actually, C–E–G is C major, but here it's E♮–G–C, which is a C major chord in first inversion? No, C major chord is C–E–G. Here we have E–G–C, which is the first inversion of C major. But the key is E♭ major, so this is not the tonic. However, looking at the context: bar 106 is the beginning of the recapitulation? The piece is in sonata form, and bar 106 is after the repeat, so it might be the start of the development or recapitulation. But the question asks if it begins on the tonic chord of the original key. The original key is E♭ major. The chord [=EGc] is not the tonic triad. However, the chord is actually spelled with natural signs"
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "Bar 106 begins with the chord [=EGc], which is a C major chord (spelled with E, G, C). The original key is E♭ major, whose tonic chord is E♭ major (E♭, G, B♭). Therefore, bar 106 does not begin on the tonic chord of the original key."
+    }
+  },
+  {
+    "index": 115,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 3,
+    "question": "In bar 108, what are the repeated notes in the C major chord?",
+    "gold": "Third",
+    "baseline_answer": "The repeated notes are E and G (the chord is C major, spelled C-E-G, and the repeated notes are E and G).",
+    "memory_answer": "Root and third",
+    "baseline_correct": false,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0006",
+      "mem_0056",
+      "mem_0091",
+      "mem_0066",
+      "mem_0031"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The repeated notes are E and G (the chord is C major, spelled C-E-G, and the repeated notes are E and G).\",\n  \"evidence\": \"In bar 108, the chord is written as [c=e]2, which in ABC notation represents a C major chord with the notes C (c), E (=e), and G (implied by the chord symbol). The repeated notes are E (=e) and G (implied), as the chord is played twice in the bar.\"\n}",
+    "memory_raw": "```json\n{\n  \"answer\": \"Root and third\",\n  \"evidence\": \"In bar 108, the chord is [c=e]2, which is a C major chord (C, E, G). The repeated notes are C (root) and E (third), as indicated by the chord spelling [c=e]2 showing C and E are held or repeated.\"\n}\n```",
+    "baseline_json": {
+      "answer": "The repeated notes are E and G (the chord is C major, spelled C-E-G, and the repeated notes are E and G).",
+      "evidence": "In bar 108, the chord is written as [c=e]2, which in ABC notation represents a C major chord with the notes C (c), E (=e), and G (implied by the chord symbol). The repeated notes are E (=e) and G (implied), as the chord is played twice in the bar."
+    },
+    "memory_json": {
+      "raw": "```json\n{\n  \"answer\": \"Root and third\",\n  \"evidence\": \"In bar 108, the chord is [c=e]2, which is a C major chord (C, E, G). The repeated notes are C (root) and E (third), as indicated by the chord spelling [c=e]2 showing C and E are held or repeated.\"\n}\n```"
+    }
+  },
+  {
+    "index": 116,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 3,
+    "question": "In bars 98–105, is there an imperfect cadence?",
+    "gold": "No",
+    "baseline_answer": "No, bars 98–105 do not contain an imperfect cadence. The passage ends with a perfect (authentic) cadence in E♭ major (V–I) in bar 105, where the final chord is G♭,B♭,E♭ (tonic).",
+    "memory_answer": "No",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0042",
+      "mem_0078",
+      "mem_0007",
+      "mem_0054",
+      "mem_0055"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No, bars 98–105 do not contain an imperfect cadence. The passage ends with a perfect (authentic) cadence in E♭ major (V–I) in bar 105, where the final chord is G♭,B♭,E♭ (tonic).\",\n  \"evidence\": \"In bars 98–105, the harmony moves from a dominant preparation (bars 98–104) to a clear tonic chord in bar 105: [G,B,E]6 (G♭,B♭,E♭). The preceding bars (98–104) feature repeated dominant-function chords (e.g., D, F, A, D in bar 104) leading to the tonic. An imperfect cadence would end on the dominant (V), but here the final chord is the tonic (I), making it a perfect cadence.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bars 98–105, the harmonic progression ends with a perfect cadence (V–I) in E♭ major, not an imperfect cadence. Specifically, bar 104 contains a V chord (F,A,D) resolving to I (G,B,E) in bar 105, which is a perfect cadence.\"\n}",
+    "baseline_json": {
+      "answer": "No, bars 98–105 do not contain an imperfect cadence. The passage ends with a perfect (authentic) cadence in E♭ major (V–I) in bar 105, where the final chord is G♭,B♭,E♭ (tonic).",
+      "evidence": "In bars 98–105, the harmony moves from a dominant preparation (bars 98–104) to a clear tonic chord in bar 105: [G,B,E]6 (G♭,B♭,E♭). The preceding bars (98–104) feature repeated dominant-function chords (e.g., D, F, A, D in bar 104) leading to the tonic. An imperfect cadence would end on the dominant (V), but here the final chord is the tonic (I), making it a perfect cadence."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "In bars 98–105, the harmonic progression ends with a perfect cadence (V–I) in E♭ major, not an imperfect cadence. Specifically, bar 104 contains a V chord (F,A,D) resolving to I (G,B,E) in bar 105, which is a perfect cadence."
+    }
+  },
+  {
+    "index": 117,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 4,
+    "question": "What is the genre of the piece?",
+    "gold": "Sonata",
+    "baseline_answer": "Sonata",
+    "memory_answer": "Sonata",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0045",
+      "mem_0069",
+      "mem_0083",
+      "mem_0093",
+      "mem_0011"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Sonata\",\n  \"evidence\": \"The title in the ABC notation is \\\"Piano Sonata No. 1, Op. 10\\\" by Ludwig van Beethoven, which identifies the genre as a sonata.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Sonata\",\n  \"evidence\": \"The ABC notation includes the title 'Piano Sonata No. 1, Op. 10' and the composer 'Ludwig van Beethoven', which clearly indicates the genre is a sonata.\"\n}",
+    "baseline_json": {
+      "answer": "Sonata",
+      "evidence": "The title in the ABC notation is \"Piano Sonata No. 1, Op. 10\" by Ludwig van Beethoven, which identifies the genre as a sonata."
+    },
+    "memory_json": {
+      "answer": "Sonata",
+      "evidence": "The ABC notation includes the title 'Piano Sonata No. 1, Op. 10' and the composer 'Ludwig van Beethoven', which clearly indicates the genre is a sonata."
+    }
+  },
+  {
+    "index": 118,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 4,
+    "question": "In which bar does the principal motif appear?",
+    "gold": "01-Apr",
+    "baseline_answer": "The principal motif appears in bar 1.",
+    "memory_answer": "1",
+    "baseline_correct": false,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0022",
+      "mem_0057",
+      "mem_0070",
+      "mem_0094",
+      "mem_0034"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The principal motif appears in bar 1.\",\n  \"evidence\": \"The score begins with the principal motif in bar 1: `[EGc]3[Q:1/4=180] z/ G<ec/ | g>ec'>g !wedge!e'2`. This motif is characterized by the ascending arpeggio figure (E-G-c) followed by a quick scalar run and a leap, which recurs throughout the movement.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"1\",\n  \"evidence\": \"The principal motif (the opening melodic figure) first appears in bar 1, as shown in the ABC notation: V:1 |:!f!\\\"^Allegro molto e con brio\\\"\\\"^ten.\\\" [EGc]3[Q:1/4=180] z/ G<ec/ | g>ec'>g !wedge!e'2 |\"\n}",
+    "baseline_json": {
+      "answer": "The principal motif appears in bar 1.",
+      "evidence": "The score begins with the principal motif in bar 1: `[EGc]3[Q:1/4=180] z/ G<ec/ | g>ec'>g !wedge!e'2`. This motif is characterized by the ascending arpeggio figure (E-G-c) followed by a quick scalar run and a leap, which recurs throughout the movement."
+    },
+    "memory_json": {
+      "answer": "1",
+      "evidence": "The principal motif (the opening melodic figure) first appears in bar 1, as shown in the ABC notation: V:1 |:!f!\"^Allegro molto e con brio\"\"^ten.\" [EGc]3[Q:1/4=180] z/ G<ec/ | g>ec'>g !wedge!e'2 |"
+    }
+  },
+  {
+    "index": 119,
+    "song_id": "Beethoven_Piano_Sonata_No._5_in_C-Minor_Op._10_No._1",
+    "level": 4,
+    "question": "What is the performance form of the piece?",
+    "gold": "Piano solo",
+    "baseline_answer": "Sonata form (exposition, development, recapitulation, and coda).",
+    "memory_answer": "Sonata",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0011",
+      "mem_0021",
+      "mem_0033",
+      "mem_0046",
+      "mem_0045"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Sonata form (exposition, development, recapitulation, and coda).\",\n  \"evidence\": \"The score is titled 'Piano Sonata No. 1, Op. 10' by Beethoven. The first movement is marked 'Allegro molto e con brio' in Eb major, with a clear exposition (bars 1–105), development (bars 106–168), recapitulation (bars 169–281), and coda (bars 282–284). The second movement is 'Adagio molto' in Ab major (bar 285 onward), and the third movement is 'Prestissimo' in Eb major (bar 397 onward), consistent with a three-movement sonata cycle.\"\n}",
+    "memory_raw": "```json\n{\n  \"answer\": \"Sonata\",\n  \"evidence\": \"The title in the ABC notation is 'Piano Sonata No. 1, Op. 10', and the piece is composed by Ludwig van Beethoven. The score is for piano solo, as indicated by the instrument name 'Piano' in the voice definitions. The structure includes multiple movements (Allegro molto e con brio, Adagio molto, Prestissimo), which is characteristic of a sonata form.\"\n}\n```",
+    "baseline_json": {
+      "answer": "Sonata form (exposition, development, recapitulation, and coda).",
+      "evidence": "The score is titled 'Piano Sonata No. 1, Op. 10' by Beethoven. The first movement is marked 'Allegro molto e con brio' in Eb major, with a clear exposition (bars 1–105), development (bars 106–168), recapitulation (bars 169–281), and coda (bars 282–284). The second movement is 'Adagio molto' in Ab major (bar 285 onward), and the third movement is 'Prestissimo' in Eb major (bar 397 onward), consistent with a three-movement sonata cycle."
+    },
+    "memory_json": {
+      "raw": "```json\n{\n  \"answer\": \"Sonata\",\n  \"evidence\": \"The title in the ABC notation is 'Piano Sonata No. 1, Op. 10', and the piece is composed by Ludwig van Beethoven. The score is for piano solo, as indicated by the instrument name 'Piano' in the voice definitions. The structure includes multiple movements (Allegro molto e con brio, Adagio molto, Prestissimo), which is characteristic of a sonata form.\"\n}\n```"
+    }
+  },
+  {
+    "index": 120,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 1,
+    "question": "What is the tempo in beats per minute?",
+    "gold": "80",
+    "baseline_answer": "80",
+    "memory_answer": "80",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0012",
+      "mem_0013",
+      "mem_0084",
+      "mem_0096",
+      "mem_0000"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"80\",\n  \"evidence\": \"The ABC header includes Q:3/8=80, which indicates a tempo of 80 quarter-note beats per minute (since the beat unit is the dotted quarter note in 6/8 time, but the standard interpretation of Q:3/8=80 is 80 dotted quarter notes per minute, which is equivalent to 240 eighth notes per minute; however, the question asks for beats per minute, and in 6/8 time the beat is typically the dotted quarter, so the tempo is 80 bpm).\"\n}",
+    "memory_raw": "{\n  \"answer\": \"80\",\n  \"evidence\": \"The ABC notation includes the tempo marking 'Q:3/8=80' at the beginning, indicating 80 beats per minute (with a dotted quarter note as the beat).\"\n}",
+    "baseline_json": {
+      "answer": "80",
+      "evidence": "The ABC header includes Q:3/8=80, which indicates a tempo of 80 quarter-note beats per minute (since the beat unit is the dotted quarter note in 6/8 time, but the standard interpretation of Q:3/8=80 is 80 dotted quarter notes per minute, which is equivalent to 240 eighth notes per minute; however, the question asks for beats per minute, and in 6/8 time the beat is typically the dotted quarter, so the tempo is 80 bpm)."
+    },
+    "memory_json": {
+      "answer": "80",
+      "evidence": "The ABC notation includes the tempo marking 'Q:3/8=80' at the beginning, indicating 80 beats per minute (with a dotted quarter note as the beat)."
+    }
+  },
+  {
+    "index": 121,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 1,
+    "question": "What instruments are used?",
+    "gold": "Piano and soprano",
+    "baseline_answer": "Mezzo-soprano and Piano",
+    "memory_answer": "Mezzo-soprano and piano",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0002",
+      "mem_0026",
+      "mem_0049",
+      "mem_0060",
+      "mem_0062"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Mezzo-soprano and Piano\",\n  \"evidence\": \"The ABC notation header specifies V:1 as 'Mezzo-soprano' and V:2 as 'Piano'. The other voices (V:3, V:7, V:4, V:5, V:6) are not assigned instrument names in the header, but V:2 is explicitly labeled 'Piano' and V:1 'Mezzo-soprano'.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Mezzo-soprano and piano\",\n  \"evidence\": \"The ABC notation shows two staves: V:1 is labeled 'Mezzo-soprano' (nm=\\\"Mezzo-soprano\\\", snm=\\\"Mzs.\\\") and V:2 is labeled 'Piano' (nm=\\\"Piano\\\", snm=\\\"Pia.\\\"). The remaining voices (V:3, V:4, V:5, V:6) are part of the piano staff as indicated by the score grouping '%%score 1 { ( 2 3 7 ) | ( 4 5 6 ) }'.\"\n}",
+    "baseline_json": {
+      "answer": "Mezzo-soprano and Piano",
+      "evidence": "The ABC notation header specifies V:1 as 'Mezzo-soprano' and V:2 as 'Piano'. The other voices (V:3, V:7, V:4, V:5, V:6) are not assigned instrument names in the header, but V:2 is explicitly labeled 'Piano' and V:1 'Mezzo-soprano'."
+    },
+    "memory_json": {
+      "answer": "Mezzo-soprano and piano",
+      "evidence": "The ABC notation shows two staves: V:1 is labeled 'Mezzo-soprano' (nm=\"Mezzo-soprano\", snm=\"Mzs.\") and V:2 is labeled 'Piano' (nm=\"Piano\", snm=\"Pia.\"). The remaining voices (V:3, V:4, V:5, V:6) are part of the piano staff as indicated by the score grouping '%%score 1 { ( 2 3 7 ) | ( 4 5 6 ) }'."
+    }
+  },
+  {
+    "index": 122,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 1,
+    "question": "Is there an anacrusis (upbeat bar)?",
+    "gold": "No",
+    "baseline_answer": "No",
+    "memory_answer": "No",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0061",
+      "mem_0074",
+      "mem_0097",
+      "mem_0014",
+      "mem_0025"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"The piece begins with a full bar of rests (z6) in all voices, and the first melodic entrance occurs on the downbeat of bar 5 (d3 c3). There is no partial bar at the start, so there is no anacrusis.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"The piece starts with a full bar of rests (z6) in all voices, and the first note of the melody (d3) occurs at the beginning of bar 5, not before a bar line. This indicates no anacrusis.\"\n}",
+    "baseline_json": {
+      "answer": "No",
+      "evidence": "The piece begins with a full bar of rests (z6) in all voices, and the first melodic entrance occurs on the downbeat of bar 5 (d3 c3). There is no partial bar at the start, so there is no anacrusis."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "The piece starts with a full bar of rests (z6) in all voices, and the first note of the melody (d3) occurs at the beginning of bar 5, not before a bar line. This indicates no anacrusis."
+    }
+  },
+  {
+    "index": 123,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 2,
+    "question": "In bar 8, what is the longest rest value?",
+    "gold": "Dotted crotchet rest",
+    "baseline_answer": "The longest rest value in bar 8 is a quarter rest (1/4).",
+    "memory_answer": "Crotchet rest",
+    "baseline_correct": false,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0075",
+      "mem_0004",
+      "mem_0003",
+      "mem_0005",
+      "mem_0015"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The longest rest value in bar 8 is a quarter rest (1/4).\",\n  \"evidence\": \"In bar 8 of V:1, the notation is 'A3 z z A', which contains a quarter rest (z). In V:2, bar 8 is '[DF]3 F3', which has no rest. In V:3, bar 8 is 'F,2 A, DA,F,' with no rest. In V:4, bar 8 is 'z3 A,,3', which contains a dotted half rest (z3). In V:5, bar 8 is 'D,,/C,,/D,,/E,,/F,,/G,,/ z D,,2', which contains a quarter rest (z). In V:6, bar 8 is 'x6', which is a full measure rest (x6). The longest rest value among all voices in bar 8 is the dotted half rest (z3) in V:4, which equals 3/8 of a measure in 6/8 time, but the question asks for the longest rest value, which is the dotted half rest (3/8). However, the ABC notation 'z3' represents a rest of 3/8 duration, which is the longest rest in that bar.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Crotchet rest\",\n  \"evidence\": \"In bar 8 of the ABC notation, the V:1 part shows 'A3 z z A', which includes a crotchet rest (z). The other voices in bar 8 have no rests longer than a crotchet. Therefore, the longest rest value in bar 8 is a crotchet rest.\"\n}",
+    "baseline_json": {
+      "answer": "The longest rest value in bar 8 is a quarter rest (1/4).",
+      "evidence": "In bar 8 of V:1, the notation is 'A3 z z A', which contains a quarter rest (z). In V:2, bar 8 is '[DF]3 F3', which has no rest. In V:3, bar 8 is 'F,2 A, DA,F,' with no rest. In V:4, bar 8 is 'z3 A,,3', which contains a dotted half rest (z3). In V:5, bar 8 is 'D,,/C,,/D,,/E,,/F,,/G,,/ z D,,2', which contains a quarter rest (z). In V:6, bar 8 is 'x6', which is a full measure rest (x6). The longest rest value among all voices in bar 8 is the dotted half rest (z3) in V:4, which equals 3/8 of a measure in 6/8 time, but the question asks for the longest rest value, which is the dotted half rest (3/8). However, the ABC notation 'z3' represents a rest of 3/8 duration, which is the longest rest in that bar."
+    },
+    "memory_json": {
+      "answer": "Crotchet rest",
+      "evidence": "In bar 8 of the ABC notation, the V:1 part shows 'A3 z z A', which includes a crotchet rest (z). The other voices in bar 8 have no rests longer than a crotchet. Therefore, the longest rest value in bar 8 is a crotchet rest."
+    }
+  },
+  {
+    "index": 124,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 2,
+    "question": "In bar 8, is there an accidental, and what is it?",
+    "gold": "No",
+    "baseline_answer": "Yes, there is an accidental. In bar 8, the note A in the melody (V:1) is natural (A natural), as indicated by the absence of any flat or sharp sign in the key signature of D major (which has F# and C#). The A is not affected by the key signature, so it is A natural.",
+    "memory_answer": "Yes, A♭",
+    "baseline_correct": true,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0076",
+      "mem_0052",
+      "mem_0064",
+      "mem_0087",
+      "mem_0065"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Yes, there is an accidental. In bar 8, the note A in the melody (V:1) is natural (A natural), as indicated by the absence of any flat or sharp sign in the key signature of D major (which has F# and C#). The A is not affected by the key signature, so it is A natural.\",\n  \"evidence\": \"In bar 8 of V:1, the ABC notation shows 'A3 z z A'. The key signature is D major (K:D), which has F# and C#. The note A is not sharp or flat in the key signature, so it is A natural. No accidental symbol (^ for sharp, _ for flat, = for natural) is present before the A, confirming it is A natural.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Yes, A♭\",\n  \"evidence\": \"In bar 8 of the ABC notation, the note _B3 appears in the vocal line (V:1), which indicates an A♭ (the flat sign before B lowers it by a half step).\"\n}",
+    "baseline_json": {
+      "answer": "Yes, there is an accidental. In bar 8, the note A in the melody (V:1) is natural (A natural), as indicated by the absence of any flat or sharp sign in the key signature of D major (which has F# and C#). The A is not affected by the key signature, so it is A natural.",
+      "evidence": "In bar 8 of V:1, the ABC notation shows 'A3 z z A'. The key signature is D major (K:D), which has F# and C#. The note A is not sharp or flat in the key signature, so it is A natural. No accidental symbol (^ for sharp, _ for flat, = for natural) is present before the A, confirming it is A natural."
+    },
+    "memory_json": {
+      "answer": "Yes, A♭",
+      "evidence": "In bar 8 of the ABC notation, the note _B3 appears in the vocal line (V:1), which indicates an A♭ (the flat sign before B lowers it by a half step)."
+    }
+  },
+  {
+    "index": 125,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 2,
+    "question": "In bar 1, what is the dynamic marking?",
+    "gold": "mp",
+    "baseline_answer": "mp",
+    "memory_answer": "mp",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0039",
+      "mem_0053",
+      "mem_0063",
+      "mem_0077",
+      "mem_0003"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"mp\",\n  \"evidence\": \"In bar 1 of V:2, the dynamic marking is '!mp!!mp!' which indicates 'mp' (mezzo-piano).\"\n}",
+    "memory_raw": "{\n  \"answer\": \"mp\",\n  \"evidence\": \"In the ABC notation, V:2 (Piano) has '!mp!!mp!' at the start of bar 1, indicating a dynamic marking of mp (mezzo-piano).\"\n}",
+    "baseline_json": {
+      "answer": "mp",
+      "evidence": "In bar 1 of V:2, the dynamic marking is '!mp!!mp!' which indicates 'mp' (mezzo-piano)."
+    },
+    "memory_json": {
+      "answer": "mp",
+      "evidence": "In the ABC notation, V:2 (Piano) has '!mp!!mp!' at the start of bar 1, indicating a dynamic marking of mp (mezzo-piano)."
+    }
+  },
+  {
+    "index": 126,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 3,
+    "question": "In bars 128–129, is there a perfect cadence?",
+    "gold": "Yes",
+    "baseline_answer": "No, bars 128–129 do not contain a perfect cadence. The harmony in V:4 moves from G/D/G/D/G/D/ (G major) to F/D/F/D/F/D/ (F major), and the bass in V:5 shows G,/D,/G,/D,/G,/D,/ moving to F,/D,/F,/D,/G,/D,/ — this is a stepwise descending motion (G to F) in the bass, not the dominant-to-tonic root movement required for a perfect cadence. The final chord in bar 129 is F major, not the tonic D major.",
+    "memory_answer": "No",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0042",
+      "mem_0078",
+      "mem_0054",
+      "mem_0067",
+      "mem_0092"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No, bars 128–129 do not contain a perfect cadence. The harmony in V:4 moves from G/D/G/D/G/D/ (G major) to F/D/F/D/F/D/ (F major), and the bass in V:5 shows G,/D,/G,/D,/G,/D,/ moving to F,/D,/F,/D,/G,/D,/ — this is a stepwise descending motion (G to F) in the bass, not the dominant-to-tonic root movement required for a perfect cadence. The final chord in bar 129 is F major, not the tonic D major.\",\n  \"evidence\": \"In bars 128–129, V:4 has: bar 128: G,/D,/G,/D,/G,/D,/ (G major chord), bar 129: F,/D,/F,/D,/G,/D,/ (F major chord). V:5 shows: bar 128: G,/D,/G,/D,/G,/D,/ (G bass), bar 129: F,/D,/F,/D,/G,/D,/ (F bass). The progression is from G major to F major, a descending whole step, not V–I in D major. The key signature is D major (two sharps), so a perfect cadence would require A major (V) to D major (I). No such progression occurs here.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bars 128–129, the harmony moves from a prolonged A major (V of D) to D major (I) in bar 129, but the cadence is not a perfect cadence because the final chord is not in root position with the tonic in the bass and the leading tone in the soprano resolving to the tonic. The bass line in V:4 shows A, (bar 128) moving to G,/D,/G,/D,/G,/D,/ (bar 129), which is a tonic pedal, not a root-position V–I. The soprano (V:1) has A3–A3–A2 D (bar 128) then D6– (bar 129), but the harmonic context and bass motion do not support a perfect cadence.\"\n}",
+    "baseline_json": {
+      "answer": "No, bars 128–129 do not contain a perfect cadence. The harmony in V:4 moves from G/D/G/D/G/D/ (G major) to F/D/F/D/F/D/ (F major), and the bass in V:5 shows G,/D,/G,/D,/G,/D,/ moving to F,/D,/F,/D,/G,/D,/ — this is a stepwise descending motion (G to F) in the bass, not the dominant-to-tonic root movement required for a perfect cadence. The final chord in bar 129 is F major, not the tonic D major.",
+      "evidence": "In bars 128–129, V:4 has: bar 128: G,/D,/G,/D,/G,/D,/ (G major chord), bar 129: F,/D,/F,/D,/G,/D,/ (F major chord). V:5 shows: bar 128: G,/D,/G,/D,/G,/D,/ (G bass), bar 129: F,/D,/F,/D,/G,/D,/ (F bass). The progression is from G major to F major, a descending whole step, not V–I in D major. The key signature is D major (two sharps), so a perfect cadence would require A major (V) to D major (I). No such progression occurs here."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "In bars 128–129, the harmony moves from a prolonged A major (V of D) to D major (I) in bar 129, but the cadence is not a perfect cadence because the final chord is not in root position with the tonic in the bass and the leading tone in the soprano resolving to the tonic. The bass line in V:4 shows A, (bar 128) moving to G,/D,/G,/D,/G,/D,/ (bar 129), which is a tonic pedal, not a root-position V–I. The soprano (V:1) has A3–A3–A2 D (bar 128) then D6– (bar 129), but the harmonic context and bass motion do not support a perfect cadence."
+    }
+  },
+  {
+    "index": 127,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 3,
+    "question": "In bar 135, is there a chord I?",
+    "gold": "Yes",
+    "baseline_answer": "No, bar 135 contains only rests in all voices, not a chord I.",
+    "memory_answer": "No",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0079",
+      "mem_0008",
+      "mem_0019",
+      "mem_0020",
+      "mem_0055"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No, bar 135 contains only rests in all voices, not a chord I.\",\n  \"evidence\": \"In bar 135, all voices (V:1 through V:5) show only 'z6' (a whole-bar rest). There are no notes or chords present, so no chord I or any other chord occurs.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bar 135, the final bar of the piece, the score shows only rests in all voices (V:1, V:2, V:3, V:4, V:5, V:6). There are no notes sounding, so there is no chord I (tonic chord) in this bar.\"\n}",
+    "baseline_json": {
+      "answer": "No, bar 135 contains only rests in all voices, not a chord I.",
+      "evidence": "In bar 135, all voices (V:1 through V:5) show only 'z6' (a whole-bar rest). There are no notes or chords present, so no chord I or any other chord occurs."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "In bar 135, the final bar of the piece, the score shows only rests in all voices (V:1, V:2, V:3, V:4, V:5, V:6). There are no notes sounding, so there is no chord I (tonic chord) in this bar."
+    }
+  },
+  {
+    "index": 128,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 3,
+    "question": "In bar 135, what are the repeated notes in chord I?",
+    "gold": "Tonic",
+    "baseline_answer": "In bar 135, chord I (the tonic D major chord) is sustained as a whole note in the bass (V:4) and as a dotted half note in the tenor (V:5). The repeated notes are D (the root) in the bass and F♯ (the third) in the tenor, both held without repetition.",
+    "memory_answer": "Root note",
+    "baseline_correct": true,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0006",
+      "mem_0056",
+      "mem_0031",
+      "mem_0043",
+      "mem_0066"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"In bar 135, chord I (the tonic D major chord) is sustained as a whole note in the bass (V:4) and as a dotted half note in the tenor (V:5). The repeated notes are D (the root) in the bass and F♯ (the third) in the tenor, both held without repetition.\",\n  \"evidence\": \"In bar 135, V:4 (bass) has 'D6- | D6- | D3 z3' indicating a sustained D (root) for two full measures, then a D half note. V:5 (tenor) has 'D,,/C,,/D,,/E,,/F,,/G,,/ z D,,2' showing repeated D (root) in eighth-note pattern, but the chord I is D major (D-F♯-A). The repeated notes are D (root) in V:4 and F♯ (third) in V:5, both held without repetition in the final bar.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Root note\",\n  \"evidence\": \"In bar 135, the final chord is D major (I in the key of D). The repeated notes in the chord are the root note D, as seen in the bass and other voices sustaining D throughout the bar.\"\n}",
+    "baseline_json": {
+      "answer": "In bar 135, chord I (the tonic D major chord) is sustained as a whole note in the bass (V:4) and as a dotted half note in the tenor (V:5). The repeated notes are D (the root) in the bass and F♯ (the third) in the tenor, both held without repetition.",
+      "evidence": "In bar 135, V:4 (bass) has 'D6- | D6- | D3 z3' indicating a sustained D (root) for two full measures, then a D half note. V:5 (tenor) has 'D,,/C,,/D,,/E,,/F,,/G,,/ z D,,2' showing repeated D (root) in eighth-note pattern, but the chord I is D major (D-F♯-A). The repeated notes are D (root) in V:4 and F♯ (third) in V:5, both held without repetition in the final bar."
+    },
+    "memory_json": {
+      "answer": "Root note",
+      "evidence": "In bar 135, the final chord is D major (I in the key of D). The repeated notes in the chord are the root note D, as seen in the bass and other voices sustaining D throughout the bar."
+    }
+  },
+  {
+    "index": 129,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 4,
+    "question": "What is the instrumentation/ensemble of the piece?",
+    "gold": "Piano and soprano",
+    "baseline_answer": "The piece is scored for mezzo-soprano voice and piano.",
+    "memory_answer": "Mezzo-soprano and piano",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0011",
+      "mem_0021",
+      "mem_0033",
+      "mem_0045",
+      "mem_0046"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The piece is scored for mezzo-soprano voice and piano.\",\n  \"evidence\": \"The score header shows two staves: V:1 is labeled 'Mezzo-soprano' (treble clef) and V:2 is labeled 'Piano' (treble clef). The remaining voices (V:3, V:7, V:4, V:5, V:6) are auxiliary staves for the piano part (e.g., V:3 and V:7 are treble, V:4–V:6 are bass). The ABC header '%%score 1 { ( 2 3 7 ) | ( 4 5 6 ) }' groups the piano staves together, confirming the ensemble is voice and piano.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Mezzo-soprano and piano\",\n  \"evidence\": \"The ABC notation shows V:1 treble nm=\\\"Mezzo-soprano\\\" snm=\\\"Mzs.\\\" and V:2 treble nm=\\\"Piano\\\" snm=\\\"Pia.\\\", indicating the piece is for mezzo-soprano voice and piano.\"\n}",
+    "baseline_json": {
+      "answer": "The piece is scored for mezzo-soprano voice and piano.",
+      "evidence": "The score header shows two staves: V:1 is labeled 'Mezzo-soprano' (treble clef) and V:2 is labeled 'Piano' (treble clef). The remaining voices (V:3, V:7, V:4, V:5, V:6) are auxiliary staves for the piano part (e.g., V:3 and V:7 are treble, V:4–V:6 are bass). The ABC header '%%score 1 { ( 2 3 7 ) | ( 4 5 6 ) }' groups the piano staves together, confirming the ensemble is voice and piano."
+    },
+    "memory_json": {
+      "answer": "Mezzo-soprano and piano",
+      "evidence": "The ABC notation shows V:1 treble nm=\"Mezzo-soprano\" snm=\"Mzs.\" and V:2 treble nm=\"Piano\" snm=\"Pia.\", indicating the piece is for mezzo-soprano voice and piano."
+    }
+  },
+  {
+    "index": 130,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 4,
+    "question": "In bar 1, in which part is the melody?",
+    "gold": "Piano part",
+    "baseline_answer": "The melody is in the Mezzo-soprano part (V:1).",
+    "memory_answer": "The melody is not present in bar 1; the vocal part (V:1) has rests.",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0082",
+      "mem_0010",
+      "mem_0095",
+      "mem_0022",
+      "mem_0057"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The melody is in the Mezzo-soprano part (V:1).\",\n  \"evidence\": \"In bar 1, the Mezzo-soprano part (V:1) has the notes 'd3 c3', which are the first melodic notes of the piece. The other parts (V:2, V:3, V:4, V:5, V:6, V:7) have either rests or accompaniment figures.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"The melody is not present in bar 1; the vocal part (V:1) has rests.\",\n  \"evidence\": \"In bar 1, V:1 (the Mezzo-soprano part) shows 'z6', indicating a full bar of rest. The other parts (V:2–V:6) also contain rests or accompaniment figures, but no melodic line is stated in bar 1.\"\n}",
+    "baseline_json": {
+      "answer": "The melody is in the Mezzo-soprano part (V:1).",
+      "evidence": "In bar 1, the Mezzo-soprano part (V:1) has the notes 'd3 c3', which are the first melodic notes of the piece. The other parts (V:2, V:3, V:4, V:5, V:6, V:7) have either rests or accompaniment figures."
+    },
+    "memory_json": {
+      "answer": "The melody is not present in bar 1; the vocal part (V:1) has rests.",
+      "evidence": "In bar 1, V:1 (the Mezzo-soprano part) shows 'z6', indicating a full bar of rest. The other parts (V:2–V:6) also contain rests or accompaniment figures, but no melodic line is stated in bar 1."
+    }
+  },
+  {
+    "index": 131,
+    "song_id": "Berlioz__Les_nuits_dt__Lle_inconnue",
+    "level": 4,
+    "question": "In bar 1, in which register is the melody?",
+    "gold": "Middle register",
+    "baseline_answer": "The melody in bar 1 is in the middle register, centered around D4–A4.",
+    "memory_answer": "Upper–middle register",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0082",
+      "mem_0010",
+      "mem_0095",
+      "mem_0022",
+      "mem_0057"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The melody in bar 1 is in the middle register, centered around D4–A4.\",\n  \"evidence\": \"In bar 1, the melody (V:1) consists of the notes d3 c3 B3 A2 G, which in ABC notation correspond to D4, C4, B3, A3, G3. This range (G3–D4) lies in the middle register of the mezzo-soprano voice.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Upper–middle register\",\n  \"evidence\": \"In bar 1, the melody is in the mezzo-soprano voice (V:1), which is notated in the treble clef. The first note is d3, which lies in the upper–middle register (around D4–D5). This aligns with the retrieved experience memory mem_0082, which also identifies the register as upper–middle for bar 1.\"\n}",
+    "baseline_json": {
+      "answer": "The melody in bar 1 is in the middle register, centered around D4–A4.",
+      "evidence": "In bar 1, the melody (V:1) consists of the notes d3 c3 B3 A2 G, which in ABC notation correspond to D4, C4, B3, A3, G3. This range (G3–D4) lies in the middle register of the mezzo-soprano voice."
+    },
+    "memory_json": {
+      "answer": "Upper–middle register",
+      "evidence": "In bar 1, the melody is in the mezzo-soprano voice (V:1), which is notated in the treble clef. The first note is d3, which lies in the upper–middle register (around D4–D5). This aligns with the retrieved experience memory mem_0082, which also identifies the register as upper–middle for bar 1."
+    }
+  },
+  {
+    "index": 132,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 1,
+    "question": "What is the initial tempo indication?",
+    "gold": "Allegro",
+    "baseline_answer": "Allegro, quarter note = 140",
+    "memory_answer": "Allegro",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0084",
+      "mem_0096",
+      "mem_0013",
+      "mem_0001",
+      "mem_0024"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Allegro, quarter note = 140\",\n  \"evidence\": \"The ABC header includes Q:1/4=140 and the first voice (V:1) begins with \\\"^Allegro\\\" before the first measure.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Allegro\",\n  \"evidence\": \"The ABC notation shows \\\"^Allegro\\\" at the beginning of the first voice (V:1) before the first measure, indicating the initial tempo marking.\"\n}",
+    "baseline_json": {
+      "answer": "Allegro, quarter note = 140",
+      "evidence": "The ABC header includes Q:1/4=140 and the first voice (V:1) begins with \"^Allegro\" before the first measure."
+    },
+    "memory_json": {
+      "answer": "Allegro",
+      "evidence": "The ABC notation shows \"^Allegro\" at the beginning of the first voice (V:1) before the first measure, indicating the initial tempo marking."
+    }
+  },
+  {
+    "index": 133,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 1,
+    "question": "Who is the composer?",
+    "gold": "Brahms",
+    "baseline_answer": "Vincent",
+    "memory_answer": "Vincent",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0037",
+      "mem_0048",
+      "mem_0072",
+      "mem_0098",
+      "mem_0000"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Vincent\",\n  \"evidence\": \"The ABC notation header includes 'C:Vincent', which indicates the composer.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Vincent\",\n  \"evidence\": \"The ABC notation header includes 'C:Vincent', which indicates the composer is Vincent.\"\n}",
+    "baseline_json": {
+      "answer": "Vincent",
+      "evidence": "The ABC notation header includes 'C:Vincent', which indicates the composer."
+    },
+    "memory_json": {
+      "answer": "Vincent",
+      "evidence": "The ABC notation header includes 'C:Vincent', which indicates the composer is Vincent."
+    }
+  },
+  {
+    "index": 134,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 1,
+    "question": "What is the initial key?",
+    "gold": "G minor",
+    "baseline_answer": "Bb",
+    "memory_answer": "B flat major",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0001",
+      "mem_0024",
+      "mem_0038",
+      "mem_0013",
+      "mem_0036"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Bb\",\n  \"evidence\": \"The ABC header includes 'K:Bb' before the first voice definitions, indicating the initial key is B-flat major.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"B flat major\",\n  \"evidence\": \"The ABC notation includes the line 'K:Bb' which sets the initial key to B flat major.\"\n}",
+    "baseline_json": {
+      "answer": "Bb",
+      "evidence": "The ABC header includes 'K:Bb' before the first voice definitions, indicating the initial key is B-flat major."
+    },
+    "memory_json": {
+      "answer": "B flat major",
+      "evidence": "The ABC notation includes the line 'K:Bb' which sets the initial key to B flat major."
+    }
+  },
+  {
+    "index": 135,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 2,
+    "question": "In bar 108, is there a repeat sign?",
+    "gold": "Yes",
+    "baseline_answer": "No",
+    "memory_answer": "No",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0065",
+      "mem_0076",
+      "mem_0052",
+      "mem_0064",
+      "mem_0079"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bar 108, the ABC notation shows the end of a first ending with \\\":|\\\" (a repeat sign indicating the end of a section to be repeated from the beginning or from a matching \\\":|\\\" or \\\"|:\\\"). However, bar 108 itself does not contain a repeat sign; the repeat sign appears at the end of bar 108 as part of the first ending, but the bar itself is not a repeat sign. The question asks if there is a repeat sign in bar 108, and the answer is no, as the repeat sign is at the end of the bar, not within it.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bar 108, the ABC notation shows the end of a repeated section with \\\":|\\\" at the end of the bar, but the bar itself contains only musical notes: (5:4:5a/g/^f/g/a/ g2) :|. The repeat sign is a section-close repeat, not a standalone repeat sign within the bar.\"\n}",
+    "baseline_json": {
+      "answer": "No",
+      "evidence": "In bar 108, the ABC notation shows the end of a first ending with \":|\" (a repeat sign indicating the end of a section to be repeated from the beginning or from a matching \":|\" or \"|:\"). However, bar 108 itself does not contain a repeat sign; the repeat sign appears at the end of bar 108 as part of the first ending, but the bar itself is not a repeat sign. The question asks if there is a repeat sign in bar 108, and the answer is no, as the repeat sign is at the end of the bar, not within it."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "In bar 108, the ABC notation shows the end of a repeated section with \":|\" at the end of the bar, but the bar itself contains only musical notes: (5:4:5a/g/^f/g/a/ g2) :|. The repeat sign is a section-close repeat, not a standalone repeat sign within the bar."
+    }
+  },
+  {
+    "index": 136,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 2,
+    "question": "In bar 13, what is the dynamic marking?",
+    "gold": "p with crescendo",
+    "baseline_answer": "p",
+    "memory_answer": "p",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0053",
+      "mem_0063",
+      "mem_0077",
+      "mem_0088",
+      "mem_0003"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"p\",\n  \"evidence\": \"In bar 13 of the score, the dynamic marking '!p!' appears in multiple voices (e.g., V:1, V:2, V:3, V:5, V:6, V:7, V:8).\"\n}",
+    "memory_raw": "```json\n{\n  \"answer\": \"p\",\n  \"evidence\": \"In bar 13 of V:1, the score shows '!p!!<(! .e'.g' .d'.f' | .c'.e' .b.d' | (c'/b/)(b/a/) (a>d') | (g2!<)!!sfz! !>!g') z'. The dynamic marking '!p!' appears at the start of bar 13.\"\n}\n```",
+    "baseline_json": {
+      "answer": "p",
+      "evidence": "In bar 13 of the score, the dynamic marking '!p!' appears in multiple voices (e.g., V:1, V:2, V:3, V:5, V:6, V:7, V:8)."
+    },
+    "memory_json": {
+      "raw": "```json\n{\n  \"answer\": \"p\",\n  \"evidence\": \"In bar 13 of V:1, the score shows '!p!!<(! .e'.g' .d'.f' | .c'.e' .b.d' | (c'/b/)(b/a/) (a>d') | (g2!<)!!sfz! !>!g') z'. The dynamic marking '!p!' appears at the start of bar 13.\"\n}\n```"
+    }
+  },
+  {
+    "index": 137,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 2,
+    "question": "In bar 77, what is the expression marking?",
+    "gold": "Leidenschaftlich",
+    "baseline_answer": "Allegro",
+    "memory_answer": "Allegro",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0003",
+      "mem_0015",
+      "mem_0017",
+      "mem_0039",
+      "mem_0053"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Allegro\",\n  \"evidence\": \"In bar 77 of V:1, the ABC notation shows: `[K:Bb][Q:1/4=138]\\\"^Allegro\\\" z4`. The expression marking is \\\"Allegro\\\".\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Allegro\",\n  \"evidence\": \"In bar 77, the score shows the marking \\\"^Allegro\\\" (V:1, bar 77: [K:Bb][Q:1/4=138]\\\"^Allegro\\\" z4). This is a tempo/expression marking indicating the music returns to an Allegro tempo and character.\"\n}",
+    "baseline_json": {
+      "answer": "Allegro",
+      "evidence": "In bar 77 of V:1, the ABC notation shows: `[K:Bb][Q:1/4=138]\"^Allegro\" z4`. The expression marking is \"Allegro\"."
+    },
+    "memory_json": {
+      "answer": "Allegro",
+      "evidence": "In bar 77, the score shows the marking \"^Allegro\" (V:1, bar 77: [K:Bb][Q:1/4=138]\"^Allegro\" z4). This is a tempo/expression marking indicating the music returns to an Allegro tempo and character."
+    }
+  },
+  {
+    "index": 138,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 3,
+    "question": "In bar 110, is there a suspension or anticipation in the chord?",
+    "gold": "No",
+    "baseline_answer": "No, there is no suspension or anticipation in the chord at bar 110.",
+    "memory_answer": "No",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0018",
+      "mem_0092",
+      "mem_0008",
+      "mem_0019",
+      "mem_0020"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No, there is no suspension or anticipation in the chord at bar 110.\",\n  \"evidence\": \"In bar 110, the final chord is a unison G (or G major) across all voices: V:1 ends with 'g3 z', V:2 with 'g'3 z', V:3 with '[dg]3 z', V:5 with 'a3 z', V:6 with 'e3 z', V:7 with '[G,,G,]3 z', and V:8 with '[Dd]3 z'. All voices resolve to the tonic chord (G major) without any non-chord tones that would create a suspension or anticipation. The chord is a straightforward tonic arrival with no delayed or early resolution of any voice.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"No\",\n  \"evidence\": \"In bar 110, the final chord is a unison G (g'3 z in V.1, g'3 z in V.2, [dg]3 z in V.3, a3 z in V.5, e3 z in V.6, [G,,G,]3 z in V.7, and similar in other voices). There is no dissonance or non-chord tone that would create a suspension or anticipation; the chord is a straightforward tonic resolution.\"\n}",
+    "baseline_json": {
+      "answer": "No, there is no suspension or anticipation in the chord at bar 110.",
+      "evidence": "In bar 110, the final chord is a unison G (or G major) across all voices: V:1 ends with 'g3 z', V:2 with 'g'3 z', V:3 with '[dg]3 z', V:5 with 'a3 z', V:6 with 'e3 z', V:7 with '[G,,G,]3 z', and V:8 with '[Dd]3 z'. All voices resolve to the tonic chord (G major) without any non-chord tones that would create a suspension or anticipation. The chord is a straightforward tonic arrival with no delayed or early resolution of any voice."
+    },
+    "memory_json": {
+      "answer": "No",
+      "evidence": "In bar 110, the final chord is a unison G (g'3 z in V.1, g'3 z in V.2, [dg]3 z in V.3, a3 z in V.5, e3 z in V.6, [G,,G,]3 z in V.7, and similar in other voices). There is no dissonance or non-chord tone that would create a suspension or anticipation; the chord is a straightforward tonic resolution."
+    }
+  },
+  {
+    "index": 139,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 3,
+    "question": "In bars 109–110, is there a perfect cadence?",
+    "gold": "Yes",
+    "baseline_answer": "No, bars 109–110 do not form a perfect cadence. In bar 109, the harmony moves from a C major chord (V of F) to a G major chord (I of G) in the key of G, but the final bar 110 ends on a G major chord, which is the tonic of the new key. However, the progression in bars 109–110 is V–I in G major, which is a perfect cadence in that key. But the question likely refers to the overall key of the piece (Bb major) or the immediate context. In the key of Bb, bars 109–110 show a V–I in G major, not in Bb. Therefore, it is not a perfect cadence in the home key.",
+    "memory_answer": "Yes",
+    "baseline_correct": false,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0042",
+      "mem_0078",
+      "mem_0054",
+      "mem_0067",
+      "mem_0092"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"No, bars 109–110 do not form a perfect cadence. In bar 109, the harmony moves from a C major chord (V of F) to a G major chord (I of G) in the key of G, but the final bar 110 ends on a G major chord, which is the tonic of the new key. However, the progression in bars 109–110 is V–I in G major, which is a perfect cadence in that key. But the question likely refers to the overall key of the piece (Bb major) or the immediate context. In the key of Bb, bars 109–110 show a V–I in G major, not in Bb. Therefore, it is not a perfect cadence in the home key.\",\n  \"evidence\": \"In bar 109, the harmony is V of G (D major chord: D, F#, A) moving to I of G (G major chord: G, B, D) in bar 110. The final chord is G major, which is the tonic of G major, not Bb major. The piece ends in G major, so the cadence is a perfect cadence in G major, but not in the original key of Bb.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Yes\",\n  \"evidence\": \"In bars 109–110, the final two bars of the piece, the harmony moves from V (dominant) to I (tonic) in Bb major. In bar 109, the bassoon (V:7) plays C and G (dominant harmony), and in bar 110, the final chord is a Bb major chord (tonic) across all voices, confirming a perfect cadence.\"\n}",
+    "baseline_json": {
+      "answer": "No, bars 109–110 do not form a perfect cadence. In bar 109, the harmony moves from a C major chord (V of F) to a G major chord (I of G) in the key of G, but the final bar 110 ends on a G major chord, which is the tonic of the new key. However, the progression in bars 109–110 is V–I in G major, which is a perfect cadence in that key. But the question likely refers to the overall key of the piece (Bb major) or the immediate context. In the key of Bb, bars 109–110 show a V–I in G major, not in Bb. Therefore, it is not a perfect cadence in the home key.",
+      "evidence": "In bar 109, the harmony is V of G (D major chord: D, F#, A) moving to I of G (G major chord: G, B, D) in bar 110. The final chord is G major, which is the tonic of G major, not Bb major. The piece ends in G major, so the cadence is a perfect cadence in G major, but not in the original key of Bb."
+    },
+    "memory_json": {
+      "answer": "Yes",
+      "evidence": "In bars 109–110, the final two bars of the piece, the harmony moves from V (dominant) to I (tonic) in Bb major. In bar 109, the bassoon (V:7) plays C and G (dominant harmony), and in bar 110, the final chord is a Bb major chord (tonic) across all voices, confirming a perfect cadence."
+    }
+  },
+  {
+    "index": 140,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 3,
+    "question": "In bar 110, what are the repeated notes in chord i?",
+    "gold": "Root, third, fifth",
+    "baseline_answer": "In bar 110, the repeated notes in chord i are G (in the bass) and B♭ (in the upper voices).",
+    "memory_answer": "Root note",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0006",
+      "mem_0056",
+      "mem_0031",
+      "mem_0043",
+      "mem_0066"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"In bar 110, the repeated notes in chord i are G (in the bass) and B♭ (in the upper voices).\",\n  \"evidence\": \"In bar 110, the final chord is a G minor chord (i in B♭ major). The bass voice (V:7) plays G3, while the upper voices (V:1, V:2, V:3, V:5, V:6) play B♭ and D, with the B♭ repeated in multiple octaves.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Root note\",\n  \"evidence\": \"In bar 110, the chord i (G minor) is represented by the final note g in the bass (V:7) and the final chord g3 z in the treble (V:1, V:2, V:3, V:5, V:6). The repeated notes are the root note G.\"\n}",
+    "baseline_json": {
+      "answer": "In bar 110, the repeated notes in chord i are G (in the bass) and B♭ (in the upper voices).",
+      "evidence": "In bar 110, the final chord is a G minor chord (i in B♭ major). The bass voice (V:7) plays G3, while the upper voices (V:1, V:2, V:3, V:5, V:6) play B♭ and D, with the B♭ repeated in multiple octaves."
+    },
+    "memory_json": {
+      "answer": "Root note",
+      "evidence": "In bar 110, the chord i (G minor) is represented by the final note g in the bass (V:7) and the final chord g3 z in the treble (V:1, V:2, V:3, V:5, V:6). The repeated notes are the root note G."
+    }
+  },
+  {
+    "index": 141,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 4,
+    "question": "What is the performance form of the piece?",
+    "gold": "Orchestra",
+    "baseline_answer": "The piece is in a ternary (ABA) form with a central Vivace section in G major (later A major for transposed instruments) framed by Allegro sections in Bb major (C major for transposed instruments). The score includes tempo changes, repeats, and a coda.",
+    "memory_answer": "Orchestral",
+    "baseline_correct": false,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0011",
+      "mem_0021",
+      "mem_0033",
+      "mem_0046",
+      "mem_0045"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The piece is in a ternary (ABA) form with a central Vivace section in G major (later A major for transposed instruments) framed by Allegro sections in Bb major (C major for transposed instruments). The score includes tempo changes, repeats, and a coda.\",\n  \"evidence\": \"The ABC notation shows the piece begins in Bb major (K:Bb) with an Allegro tempo (Q:1/4=140). After a ritardando and a tempo change, the key changes to G major (K:G) with a Vivace marking (Q:1/4=160). This Vivace section is followed by Largo interruptions and returns to Vivace, then a return to Bb major (K:Bb) and Allegro. The structure includes repeat signs (: |) and a final coda (|: ... :| .g z .^f z | !>!g3 z |]). This ABA pattern with contrasting tempo and key is characteristic of a ternary form.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Orchestral\",\n  \"evidence\": \"The score includes multiple instrument groups: woodwinds (Piccolo, Flute, Oboes, Clarinets, Bassoons), brass (Horns, Trumpets, Trombones), percussion (Timpani, Triangle), and strings (Violins, Violas, Violoncellos, Contrabasses), indicating a full orchestra.\"\n}",
+    "baseline_json": {
+      "answer": "The piece is in a ternary (ABA) form with a central Vivace section in G major (later A major for transposed instruments) framed by Allegro sections in Bb major (C major for transposed instruments). The score includes tempo changes, repeats, and a coda.",
+      "evidence": "The ABC notation shows the piece begins in Bb major (K:Bb) with an Allegro tempo (Q:1/4=140). After a ritardando and a tempo change, the key changes to G major (K:G) with a Vivace marking (Q:1/4=160). This Vivace section is followed by Largo interruptions and returns to Vivace, then a return to Bb major (K:Bb) and Allegro. The structure includes repeat signs (: |) and a final coda (|: ... :| .g z .^f z | !>!g3 z |]). This ABA pattern with contrasting tempo and key is characteristic of a ternary form."
+    },
+    "memory_json": {
+      "answer": "Orchestral",
+      "evidence": "The score includes multiple instrument groups: woodwinds (Piccolo, Flute, Oboes, Clarinets, Bassoons), brass (Horns, Trumpets, Trombones), percussion (Timpani, Triangle), and strings (Violins, Violas, Violoncellos, Contrabasses), indicating a full orchestra."
+    }
+  },
+  {
+    "index": 142,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 4,
+    "question": "What is the orchestration/ensemble of the piece?",
+    "gold": "Double wind scoring",
+    "baseline_answer": "The piece is scored for a large orchestra with the following sections: Woodwinds (Piccolo, Flute, 2 Oboes, B♭ Clarinet 1, B♭ Clarinet 2, 2 Bassoons), Brass (Horn in F 1, Horn in F 2, B♭ Trumpet 1, B♭ Trumpet 2, Trombone 1 & 2, Trombone 3), Percussion (Timpani tuned to G and D, Triangle), and Strings (Violins 1, Violins 2, Violas, Violoncellos, Contrabasses).",
+    "memory_answer": "Full orchestra (symphonic orchestra) with piccolo, flute, 2 oboes, 2 B♭ clarinets, 2 bassoons, 2 horns in F, 2 B♭ trumpets, 3 trombones, timpani, triangle, and strings (violins 1 & 2, violas, violoncellos, contrabasses).",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0011",
+      "mem_0021",
+      "mem_0033",
+      "mem_0045",
+      "mem_0046"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The piece is scored for a large orchestra with the following sections: Woodwinds (Piccolo, Flute, 2 Oboes, B♭ Clarinet 1, B♭ Clarinet 2, 2 Bassoons), Brass (Horn in F 1, Horn in F 2, B♭ Trumpet 1, B♭ Trumpet 2, Trombone 1 & 2, Trombone 3), Percussion (Timpani tuned to G and D, Triangle), and Strings (Violins 1, Violins 2, Violas, Violoncellos, Contrabasses).\",\n  \"evidence\": \"The ABC notation header includes the %%score directive listing all voices: [ 1 2 ( 3 4 ) { 5 6 } 7 ] [ { 8 9 } { 10 11 } { 12 13 } ] 14 15 [ { 16 17 } 18 19 20 ]. Each voice is named in the V: lines: V:1 Piccolo, V:2 Flute, V:3 2 Oboes, V:4 (unlabeled but part of oboe group), V:5 B♭ Clarinet 1, V:6 B♭ Clarinet 2, V:7 2 Bassoons, V:8 Horn in F 1, V:9 Horn in F 2, V:10 B♭ Trumpet 1, V:11 B♭ Trumpet 2, V:12 Trombone 1 & 2, V:13 Trombone 3, V:14 Timpani (G, D), V:15 Triangle, V:16 Violins 1, V:17 Violins 2, V:18 Violas, V:19 Violoncellos, V:20 Contrabasses.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Full orchestra (symphonic orchestra) with piccolo, flute, 2 oboes, 2 B♭ clarinets, 2 bassoons, 2 horns in F, 2 B♭ trumpets, 3 trombones, timpani, triangle, and strings (violins 1 & 2, violas, violoncellos, contrabasses).\",\n  \"evidence\": \"The ABC header defines 20 voices with specific instrument names: V:1 Piccolo, V:2 Flute, V:3 2 Oboes, V:4 (oboes 2), V:5 B♭ Clarinet 1, V:6 B♭ Clarinet 2, V:7 2 Bassoons, V:8 Horn in F 1, V:9 Horn in F 2, V:10 B♭ Trumpet 1, V:11 B♭ Trumpet 2, V:12 Trombone 1 & 2, V:13 Trombone 3, V:14 Timpani (G, D), V:15 Triangle, V:16 Violins 1, V:17 Violins 2, V:18 Violas, V:19 Violoncellos, V:20 Contrabasses. The score also includes tempo markings, dynamics, and articulations typical of a full orchestral work.\"\n}",
+    "baseline_json": {
+      "answer": "The piece is scored for a large orchestra with the following sections: Woodwinds (Piccolo, Flute, 2 Oboes, B♭ Clarinet 1, B♭ Clarinet 2, 2 Bassoons), Brass (Horn in F 1, Horn in F 2, B♭ Trumpet 1, B♭ Trumpet 2, Trombone 1 & 2, Trombone 3), Percussion (Timpani tuned to G and D, Triangle), and Strings (Violins 1, Violins 2, Violas, Violoncellos, Contrabasses).",
+      "evidence": "The ABC notation header includes the %%score directive listing all voices: [ 1 2 ( 3 4 ) { 5 6 } 7 ] [ { 8 9 } { 10 11 } { 12 13 } ] 14 15 [ { 16 17 } 18 19 20 ]. Each voice is named in the V: lines: V:1 Piccolo, V:2 Flute, V:3 2 Oboes, V:4 (unlabeled but part of oboe group), V:5 B♭ Clarinet 1, V:6 B♭ Clarinet 2, V:7 2 Bassoons, V:8 Horn in F 1, V:9 Horn in F 2, V:10 B♭ Trumpet 1, V:11 B♭ Trumpet 2, V:12 Trombone 1 & 2, V:13 Trombone 3, V:14 Timpani (G, D), V:15 Triangle, V:16 Violins 1, V:17 Violins 2, V:18 Violas, V:19 Violoncellos, V:20 Contrabasses."
+    },
+    "memory_json": {
+      "answer": "Full orchestra (symphonic orchestra) with piccolo, flute, 2 oboes, 2 B♭ clarinets, 2 bassoons, 2 horns in F, 2 B♭ trumpets, 3 trombones, timpani, triangle, and strings (violins 1 & 2, violas, violoncellos, contrabasses).",
+      "evidence": "The ABC header defines 20 voices with specific instrument names: V:1 Piccolo, V:2 Flute, V:3 2 Oboes, V:4 (oboes 2), V:5 B♭ Clarinet 1, V:6 B♭ Clarinet 2, V:7 2 Bassoons, V:8 Horn in F 1, V:9 Horn in F 2, V:10 B♭ Trumpet 1, V:11 B♭ Trumpet 2, V:12 Trombone 1 & 2, V:13 Trombone 3, V:14 Timpani (G, D), V:15 Triangle, V:16 Violins 1, V:17 Violins 2, V:18 Violas, V:19 Violoncellos, V:20 Contrabasses. The score also includes tempo markings, dynamics, and articulations typical of a full orchestral work."
+    }
+  },
+  {
+    "index": 143,
+    "song_id": "Brahms_-_Hungarian_Dance_No._5",
+    "level": 4,
+    "question": "In which part does the principal theme first appear?",
+    "gold": "Woodwinds and strings",
+    "baseline_answer": "The principal theme first appears in the Piccolo (V:1) at measure 9.",
+    "memory_answer": "Piccolo",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0034",
+      "mem_0047",
+      "mem_0022",
+      "mem_0057",
+      "mem_0070"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The principal theme first appears in the Piccolo (V:1) at measure 9.\",\n  \"evidence\": \"In the ABC notation, V:1 (Piccolo) has the first melodic material after the initial rests: at measure 9, it plays 'd3 g/b/ | d'3 b | a3 b/c'/ | b4', which is the principal theme. Other voices (V:2 Flute, V:3 Oboes, etc.) either rest or play accompaniment until later entries.\"\n}",
+    "memory_raw": "```json\n{\n  \"answer\": \"Piccolo\",\n  \"evidence\": \"The principal theme (the melodic motif d3 g/b/ | d'3 b | a3 b/c'/ | b4) first appears in V:1 (Piccolo) at bars 9-12 of the score.\"\n}\n```",
+    "baseline_json": {
+      "answer": "The principal theme first appears in the Piccolo (V:1) at measure 9.",
+      "evidence": "In the ABC notation, V:1 (Piccolo) has the first melodic material after the initial rests: at measure 9, it plays 'd3 g/b/ | d'3 b | a3 b/c'/ | b4', which is the principal theme. Other voices (V:2 Flute, V:3 Oboes, etc.) either rest or play accompaniment until later entries."
+    },
+    "memory_json": {
+      "raw": "```json\n{\n  \"answer\": \"Piccolo\",\n  \"evidence\": \"The principal theme (the melodic motif d3 g/b/ | d'3 b | a3 b/c'/ | b4) first appears in V:1 (Piccolo) at bars 9-12 of the score.\"\n}\n```"
+    }
+  },
+  {
+    "index": 144,
+    "song_id": "Brahms_-_Intermezzo_in_E-flat_major_Op._117.__1",
+    "level": 1,
+    "question": "What is the title of the piece?",
+    "gold": "Intermezzo",
+    "baseline_answer": "Intermezzo",
+    "memory_answer": "Intermezzo",
+    "baseline_correct": true,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0000",
+      "mem_0012",
+      "mem_0073",
+      "mem_0086",
+      "mem_0001"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Intermezzo\",\n  \"evidence\": \"The ABC notation header includes T:Intermezzo and T:Johannes Brahms Op. 117. № 1, indicating the title is 'Intermezzo'.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Intermezzo\",\n  \"evidence\": \"The ABC notation includes the line 'T:Intermezzo' and 'T:Johannes Brahms Op. 117.  № 1', indicating the title is Intermezzo.\"\n}",
+    "baseline_json": {
+      "answer": "Intermezzo",
+      "evidence": "The ABC notation header includes T:Intermezzo and T:Johannes Brahms Op. 117. № 1, indicating the title is 'Intermezzo'."
+    },
+    "memory_json": {
+      "answer": "Intermezzo",
+      "evidence": "The ABC notation includes the line 'T:Intermezzo' and 'T:Johannes Brahms Op. 117.  № 1', indicating the title is Intermezzo."
+    }
+  },
+  {
+    "index": 145,
+    "song_id": "Brahms_-_Intermezzo_in_E-flat_major_Op._117.__1",
+    "level": 1,
+    "question": "What is the initial tempo indication?",
+    "gold": "Andante",
+    "baseline_answer": "Quarter note = 42",
+    "memory_answer": "Andante moderato",
+    "baseline_correct": false,
+    "memory_correct": true,
+    "retrieved_memory_ids": [
+      "mem_0084",
+      "mem_0096",
+      "mem_0013",
+      "mem_0001",
+      "mem_0024"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Quarter note = 42\",\n  \"evidence\": \"The ABC header includes Q:1/4=42, indicating a tempo of 42 quarter notes per minute.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Andante moderato\",\n  \"evidence\": \"The ABC notation includes the marking \\\"^Andante moderato.\\\" at the beginning of the first voice (V:1) after the key signature and time signature, indicating the initial tempo.\"\n}",
+    "baseline_json": {
+      "answer": "Quarter note = 42",
+      "evidence": "The ABC header includes Q:1/4=42, indicating a tempo of 42 quarter notes per minute."
+    },
+    "memory_json": {
+      "answer": "Andante moderato",
+      "evidence": "The ABC notation includes the marking \"^Andante moderato.\" at the beginning of the first voice (V:1) after the key signature and time signature, indicating the initial tempo."
+    }
+  },
+  {
+    "index": 146,
+    "song_id": "Brahms_-_Intermezzo_in_E-flat_major_Op._117.__1",
+    "level": 1,
+    "question": "What is the initial expression marking?",
+    "gold": "Dolce",
+    "baseline_answer": "Andante moderato",
+    "memory_answer": "Andante moderato",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0013",
+      "mem_0001",
+      "mem_0024",
+      "mem_0036",
+      "mem_0038"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"Andante moderato\",\n  \"evidence\": \"The score contains the marking \\\"^Andante moderato.\\\" in the first measure of the treble voice (V:1) after the dynamic indications !p!!mf!.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"Andante moderato\",\n  \"evidence\": \"The ABC notation shows the expression marking \\\"^Andante moderato.\\\" in the first line of the V:1 part, right after the dynamic markings !p!!mf! and before the first note.\"\n}",
+    "baseline_json": {
+      "answer": "Andante moderato",
+      "evidence": "The score contains the marking \"^Andante moderato.\" in the first measure of the treble voice (V:1) after the dynamic indications !p!!mf!."
+    },
+    "memory_json": {
+      "answer": "Andante moderato",
+      "evidence": "The ABC notation shows the expression marking \"^Andante moderato.\" in the first line of the V:1 part, right after the dynamic markings !p!!mf! and before the first note."
+    }
+  },
+  {
+    "index": 147,
+    "song_id": "Brahms_-_Intermezzo_in_E-flat_major_Op._117.__1",
+    "level": 2,
+    "question": "In bar 1, what is the articulation marking?",
+    "gold": "Slur",
+    "baseline_answer": "The articulation marking in bar 1 is a staccato dot (.) on the first note of the right-hand melody (Ee).",
+    "memory_answer": "None",
+    "baseline_correct": false,
+    "memory_correct": false,
+    "retrieved_memory_ids": [
+      "mem_0039",
+      "mem_0015",
+      "mem_0017",
+      "mem_0089",
+      "mem_0003"
+    ],
+    "baseline_raw": "{\n  \"answer\": \"The articulation marking in bar 1 is a staccato dot (.) on the first note of the right-hand melody (Ee).\",\n  \"evidence\": \"In bar 1, V:1 shows: !p!!mf!\\\"^Andante moderato.\\\" (B |!p!\\\"_dolce\\\" [Ee]2 [Ee] [Ee]2) ([Ee] | ... The first [Ee] note has a staccato dot (.) indicated by the period after the note in the ABC notation (e.g., [Ee]2 [Ee] [Ee]2). The staccato is applied to the first note of the phrase.\"\n}",
+    "memory_raw": "{\n  \"answer\": \"None\",\n  \"evidence\": \"In bar 1 of the ABC notation, the first note (B) has no articulation marking. The only markings present are dynamic markings (!p! and !mf!) and a tempo indication (\\\"^Andante moderato.\\\"). No articulation symbols such as staccato, accent, slur, or tenuto appear in this bar.\"\n}",
+    "baseline_json": {
+      "answer": "The articulation marking in bar 1 is a staccato dot (.) on the first note of the right-hand melody (Ee).",
+      "evidence": "In bar 1, V:1 shows: !p!!mf!\"^Andante moderato.\" (B |!p!\"_dolce\" [Ee]2 [Ee] [Ee]2) ([Ee] | ... The first [Ee] note has a staccato dot (.) indicated by the period after the note in the ABC notation (e.g., [Ee]2 [Ee] [Ee]2). The staccato is applied to the first note of the phrase."
+    },
+    "memory_json": {
+      "answer": "None",
+      "evidence": "In bar 1 of the ABC notation, the first note (B) has no articulation marking. The only markings present are dynamic markings (!p! and !mf!) and a tempo indication (\"^Andante moderato.\"). No articulation symbols such as staccato, accent, slur, or tenuto appear in this bar."
+    }
+  }
+]

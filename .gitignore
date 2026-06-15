@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+# Downloaded benchmark data should not be committed.
+data/msu_bench_flat.parquet
+data/msu_bench_10_membench.json
+
+# Local environment / secrets.
+.env
+*.env
+
